@@ -1,4 +1,4 @@
-# Plots - 2023 edition (most recent actual data: Fall 2022)
+# Plots - 2022 edition
 
 # Libraries ---------------------------------------------------------------
 
@@ -6,17 +6,18 @@ library(tidyverse)
 library(showtext)
 library(cowplot)
 
-source(here::here("code", "2023", "functions.R"))
+source(here::here("code", "2022", "functions.R"))
 
 font_add_google("Merriweather", "merriweather")
 font_add_google("Inter", "inter")
 
 showtext_auto()
+showtext_opts(dpi = 320)
 
 # Data --------------------------------------------------------------------
 
 dat <-
-  read_csv(here::here("data", "processed", "2023", "state_enroll_long_2023.csv"))
+  read_csv(here::here("data", "processed", "2022", "state_enroll_long_2022.csv"))
 
 # Plots -------------------------------------------------------------------
 
@@ -44,7 +45,7 @@ p2 <-
   plot_theme() +
   theme(
     legend.position = "none",
-    plot.margin = unit(c(0.3, 0.2, 0, 1), "cm"),
+    plot.margin = unit(c(0.3, 0.2, 0, 1.5), "cm"),
     axis.text.x = element_blank()
   ) +
   scale_x_discrete(expand = expansion(add = 1)) +
@@ -105,4 +106,4 @@ plot_grid(p2, p1,
 
 # Save Plots --------------------------------------------------------------
 
-ggsave(here::here("output", "2023", "plot_2023.png"), dpi = "retina", width = 16, height = 9, units = "in")
+ggsave(here::here("output", "2022", "plot_2022.png"), dpi = "retina", width = 16, height = 9, units = "in")

@@ -1,5 +1,5 @@
 # Public School Enrollment Data
-# By state and by race - 2023 edition (most recent actual data: Fall 2022)
+# By state and by race - 2022 edition
 
 # Libraries ---------------------------------------------------------------
 
@@ -14,7 +14,7 @@ library(janitor)
 #          Fall 2020 (actual), Fall 2021 (actual), Fall 2022 (actual)
 
 num <-
-  read_excel(here::here("data", "raw", "2023", "tabn203.20.xlsx"),
+  read_excel(here::here("data", "raw", "2022", "tabn203.20.xlsx"),
     skip = 2
   ) |>
   slice(-1, -3:-8, -60:-73) |>
@@ -58,7 +58,7 @@ col_names <- c(
 # State percentages by race
 
 pct <-
-  read_excel(here::here("data", "raw", "2023", "tabn203.70.xlsx"),
+  read_excel(here::here("data", "raw", "2022", "tabn203.70.xlsx"),
     skip = 2
   ) |>
   rename(State = `State or jurisdiction`) |>
@@ -97,5 +97,5 @@ state_enroll_long <-
 
 # Write data --------------------------------------------------------------
 
-write_csv(state_enroll_wide, here::here("data", "processed", "2023", "state_enroll_wide_2023.csv"))
-write_csv(state_enroll_long, here::here("data", "processed", "2023", "state_enroll_long_2023.csv"))
+write_csv(state_enroll_wide, here::here("data", "processed", "2022", "state_enroll_wide_2022.csv"))
+write_csv(state_enroll_long, here::here("data", "processed", "2022", "state_enroll_long_2022.csv"))

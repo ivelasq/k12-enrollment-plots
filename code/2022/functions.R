@@ -11,16 +11,16 @@ plot_theme <- function(dat) {
     theme_minimal() +
     theme(
       text = element_text(
-        size = 14,
+        size = 12,
         family = "inter"
       ),
       plot.subtitle = element_text(
-        size = 20,
+        size = 18,
         family = "merriweather"
       ),
       legend.position = "bottom",
       plot.title = element_text(
-        size = 26,
+        size = 24,
         face = "bold",
         family = "merriweather"
       ),
