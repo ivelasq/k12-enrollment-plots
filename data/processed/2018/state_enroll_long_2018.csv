@@ -1,0 +1,1925 @@
+state,variable,value,year
+United States,fall_1990,41216683,1990-01-01
+United States,fall_2000,47203539,2000-01-01
+United States,fall_2008,49265572,2008-01-01
+United States,fall_2009,49360982,2009-01-01
+United States,fall_2010,49484181,2010-01-01
+United States,fall_2011,49521669,2011-01-01
+United States,fall_2012,49771118,2012-01-01
+United States,fall_2013,50044522,2013-01-01
+United States,fall_2014,50312581,2014-01-01
+United States,fall_2015,50438043,2015-01-01
+United States,fall_2016,50615189,2016-01-01
+United States,fall_2017,50685567,2017-01-01
+United States,fall_2018,50694061,2018-01-01
+United States,white_percent_2000,0.6122039350763877,2000-01-01
+United States,black_percent_2000,0.171879801415961,2000-01-01
+United States,latino_percent_2000,0.16308957999000706,2000-01-01
+United States,asian_pacific_islander_percent_2000,0.041162122053640386,2000-01-01
+United States,american_indian_alaska_native_percent_2000,0.011664561464003884,2000-01-01
+United States,white_percent_2018,0.47037157,2018-01-01
+United States,black_percent_2018,0.15127504,2018-01-01
+United States,latino_percent_2018,0.27172461,2018-01-01
+United States,asian_percent_2018,0.052761348000000007,2018-01-01
+United States,pacific_islander_percent_2018,0.0036610403,2018-01-01
+United States,american_indian_alaska_native_percent_2018,0.0096714682,2018-01-01
+United States,two_or_more_races_percent_2018,0.040534926,2018-01-01
+United States,white_enrollment_2018,23845045,2018-01-01
+United States,black_enrollment_2018,7668746,2018-01-01
+United States,latino_enrollment_2018,13774824,2018-01-01
+United States,asian_enrollment_2018,2674687,2018-01-01
+United States,pacific_islander_enrollment_2018,185593,2018-01-01
+United States,american_indian_alaska_native_enrollment_2018,490286,2018-01-01
+United States,two_or_more_races_enrollment_2018,2054880,2018-01-01
+United States,white_enrollment_2000,28898192,2000-01-01
+United States,black_enrollment_2000,8113335,2000-01-01
+United States,latino_enrollment_2000,7698405,2000-01-01
+United States,asian_pacific_islander_enrollment_2000,1942998,2000-01-01
+United States,american_indian_alaska_native_enrollment_2000,550609,2000-01-01
+Alabama,fall_1990,721806,1990-01-01
+Alabama,fall_2000,739992,2000-01-01
+Alabama,fall_2008,745668,2008-01-01
+Alabama,fall_2009,748889,2009-01-01
+Alabama,fall_2010,755552,2010-01-01
+Alabama,fall_2011,744621,2011-01-01
+Alabama,fall_2012,744637,2012-01-01
+Alabama,fall_2013,746204,2013-01-01
+Alabama,fall_2014,744164,2014-01-01
+Alabama,fall_2015,743789,2015-01-01
+Alabama,fall_2016,744930,2016-01-01
+Alabama,fall_2017,742444,2017-01-01
+Alabama,fall_2018,739716,2018-01-01
+Alabama,white_percent_2000,0.6077091745877882,2000-01-01
+Alabama,black_percent_2000,0.3646713632750125,2000-01-01
+Alabama,latino_percent_2000,0.013102631098393991,2000-01-01
+Alabama,asian_pacific_islander_percent_2000,0.007390910950713072,2000-01-01
+Alabama,american_indian_alaska_native_percent_2000,0.007125920088092299,2000-01-01
+Alabama,white_percent_2018,0.54218916,2018-01-01
+Alabama,black_percent_2018,0.32470570000000004,2018-01-01
+Alabama,latino_percent_2018,0.08393626700000001,2018-01-01
+Alabama,asian_percent_2018,0.014717811,2018-01-01
+Alabama,pacific_islander_percent_2018,0.0011909976,2018-01-01
+Alabama,american_indian_alaska_native_percent_2018,0.0093522379,2018-01-01
+Alabama,two_or_more_races_percent_2018,0.023907824,2018-01-01
+Alabama,white_enrollment_2018,401066,2018-01-01
+Alabama,black_enrollment_2018,240190,2018-01-01
+Alabama,latino_enrollment_2018,62089,2018-01-01
+Alabama,asian_enrollment_2018,10887,2018-01-01
+Alabama,pacific_islander_enrollment_2018,881,2018-01-01
+Alabama,american_indian_alaska_native_enrollment_2018,6918,2018-01-01
+Alabama,two_or_more_races_enrollment_2018,17685,2018-01-01
+Alabama,white_enrollment_2000,449700,2000-01-01
+Alabama,black_enrollment_2000,269854,2000-01-01
+Alabama,latino_enrollment_2000,9696,2000-01-01
+Alabama,asian_pacific_islander_enrollment_2000,5469,2000-01-01
+Alabama,american_indian_alaska_native_enrollment_2000,5273,2000-01-01
+Alaska,fall_1990,113903,1990-01-01
+Alaska,fall_2000,133356,2000-01-01
+Alaska,fall_2008,130662,2008-01-01
+Alaska,fall_2009,131661,2009-01-01
+Alaska,fall_2010,132104,2010-01-01
+Alaska,fall_2011,131167,2011-01-01
+Alaska,fall_2012,131489,2012-01-01
+Alaska,fall_2013,130944,2013-01-01
+Alaska,fall_2014,131176,2014-01-01
+Alaska,fall_2015,132477,2015-01-01
+Alaska,fall_2016,132737,2016-01-01
+Alaska,fall_2017,132872,2017-01-01
+Alaska,fall_2018,130963,2018-01-01
+Alaska,white_percent_2000,0.615262905306098,2000-01-01
+Alaska,black_percent_2000,0.04557725186718258,2000-01-01
+Alaska,latino_percent_2000,0.03369177239869222,2000-01-01
+Alaska,asian_pacific_islander_percent_2000,0.05501814691502445,2000-01-01
+Alaska,american_indian_alaska_native_percent_2000,0.25044992351300277,2000-01-01
+Alaska,white_percent_2018,0.47463024,2018-01-01
+Alaska,black_percent_2018,0.027274879,2018-01-01
+Alaska,latino_percent_2018,0.066812764,2018-01-01
+Alaska,asian_percent_2018,0.058024022,2018-01-01
+Alaska,pacific_islander_percent_2018,0.030565885,2018-01-01
+Alaska,american_indian_alaska_native_percent_2018,0.22784298,2018-01-01
+Alaska,two_or_more_races_percent_2018,0.11484923,2018-01-01
+Alaska,white_enrollment_2018,62159,2018-01-01
+Alaska,black_enrollment_2018,3572,2018-01-01
+Alaska,latino_enrollment_2018,8750,2018-01-01
+Alaska,asian_enrollment_2018,7599,2018-01-01
+Alaska,pacific_islander_enrollment_2018,4003,2018-01-01
+Alaska,american_indian_alaska_native_enrollment_2018,29839,2018-01-01
+Alaska,two_or_more_races_enrollment_2018,15041,2018-01-01
+Alaska,white_enrollment_2000,82049,2000-01-01
+Alaska,black_enrollment_2000,6078,2000-01-01
+Alaska,latino_enrollment_2000,4493,2000-01-01
+Alaska,asian_pacific_islander_enrollment_2000,7337,2000-01-01
+Alaska,american_indian_alaska_native_enrollment_2000,33399,2000-01-01
+Arizona,fall_1990,639853,1990-01-01
+Arizona,fall_2000,877696,2000-01-01
+Arizona,fall_2008,1087817,2008-01-01
+Arizona,fall_2009,1077831,2009-01-01
+Arizona,fall_2010,1071751,2010-01-01
+Arizona,fall_2011,1080319,2011-01-01
+Arizona,fall_2012,1089384,2012-01-01
+Arizona,fall_2013,1102445,2013-01-01
+Arizona,fall_2014,1111695,2014-01-01
+Arizona,fall_2015,1109040,2015-01-01
+Arizona,fall_2016,1123137,2016-01-01
+Arizona,fall_2017,1110851,2017-01-01
+Arizona,fall_2018,1141511,2018-01-01
+Arizona,white_percent_2000,0.5278615830538136,2000-01-01
+Arizona,black_percent_2000,0.04612417055563658,2000-01-01
+Arizona,latino_percent_2000,0.3391869166545136,2000-01-01
+Arizona,asian_pacific_islander_percent_2000,0.020564067740994604,2000-01-01
+Arizona,american_indian_alaska_native_percent_2000,0.06626326199504157,2000-01-01
+Arizona,white_percent_2018,0.37772304,2018-01-01
+Arizona,black_percent_2018,0.054832586,2018-01-01
+Arizona,latino_percent_2018,0.4563066,2018-01-01
+Arizona,asian_percent_2018,0.029482852,2018-01-01
+Arizona,pacific_islander_percent_2018,0.003877317,2018-01-01
+Arizona,american_indian_alaska_native_percent_2018,0.044702154,2018-01-01
+Arizona,two_or_more_races_percent_2018,0.033075459,2018-01-01
+Arizona,white_enrollment_2018,431175,2018-01-01
+Arizona,black_enrollment_2018,62592,2018-01-01
+Arizona,latino_enrollment_2018,520879,2018-01-01
+Arizona,asian_enrollment_2018,33655,2018-01-01
+Arizona,pacific_islander_enrollment_2018,4426,2018-01-01
+Arizona,american_indian_alaska_native_enrollment_2018,51028,2018-01-01
+Arizona,two_or_more_races_enrollment_2018,37756,2018-01-01
+Arizona,white_enrollment_2000,463302,2000-01-01
+Arizona,black_enrollment_2000,40483,2000-01-01
+Arizona,latino_enrollment_2000,297703,2000-01-01
+Arizona,asian_pacific_islander_enrollment_2000,18049,2000-01-01
+Arizona,american_indian_alaska_native_enrollment_2000,58159,2000-01-01
+Arkansas,fall_1990,436286,1990-01-01
+Arkansas,fall_2000,449959,2000-01-01
+Arkansas,fall_2008,478965,2008-01-01
+Arkansas,fall_2009,480559,2009-01-01
+Arkansas,fall_2010,482114,2010-01-01
+Arkansas,fall_2011,483114,2011-01-01
+Arkansas,fall_2012,486157,2012-01-01
+Arkansas,fall_2013,489979,2013-01-01
+Arkansas,fall_2014,490917,2014-01-01
+Arkansas,fall_2015,492132,2015-01-01
+Arkansas,fall_2016,493447,2016-01-01
+Arkansas,fall_2017,496085,2017-01-01
+Arkansas,fall_2018,495291,2018-01-01
+Arkansas,white_percent_2000,0.7171675641558453,2000-01-01
+Arkansas,black_percent_2000,0.23323680602010405,2000-01-01
+Arkansas,latino_percent_2000,0.03592105058460882,2000-01-01
+Arkansas,asian_pacific_islander_percent_2000,0.008780800028447036,2000-01-01
+Arkansas,american_indian_alaska_native_percent_2000,0.00489377921099478,2000-01-01
+Arkansas,white_percent_2018,0.60666356,2018-01-01
+Arkansas,black_percent_2018,0.201954,2018-01-01
+Arkansas,latino_percent_2018,0.13202743,2018-01-01
+Arkansas,asian_percent_2018,0.016426707,2018-01-01
+Arkansas,pacific_islander_percent_2018,0.0086898409,2018-01-01
+Arkansas,american_indian_alaska_native_percent_2018,0.0062306804999999995,2018-01-01
+Arkansas,two_or_more_races_percent_2018,0.028007776999999998,2018-01-01
+Arkansas,white_enrollment_2018,300475,2018-01-01
+Arkansas,black_enrollment_2018,100026,2018-01-01
+Arkansas,latino_enrollment_2018,65392,2018-01-01
+Arkansas,asian_enrollment_2018,8136,2018-01-01
+Arkansas,pacific_islander_enrollment_2018,4304,2018-01-01
+Arkansas,american_indian_alaska_native_enrollment_2018,3086,2018-01-01
+Arkansas,two_or_more_races_enrollment_2018,13872,2018-01-01
+Arkansas,white_enrollment_2000,322696,2000-01-01
+Arkansas,black_enrollment_2000,104947,2000-01-01
+Arkansas,latino_enrollment_2000,16163,2000-01-01
+Arkansas,asian_pacific_islander_enrollment_2000,3951,2000-01-01
+Arkansas,american_indian_alaska_native_enrollment_2000,2202,2000-01-01
+California,fall_1990,4950474,1990-01-01
+California,fall_2000,6140814,2000-01-01
+California,fall_2008,6322528,2008-01-01
+California,fall_2009,6263438,2009-01-01
+California,fall_2010,6289578,2010-01-01
+California,fall_2011,6287834,2011-01-01
+California,fall_2012,6299451,2012-01-01
+California,fall_2013,6312623,2013-01-01
+California,fall_2014,6312161,2014-01-01
+California,fall_2015,6305347,2015-01-01
+California,fall_2016,6309138,2016-01-01
+California,fall_2017,6304266,2017-01-01
+California,fall_2018,6272734,2018-01-01
+California,white_percent_2000,0.3610335729517347,2000-01-01
+California,black_percent_2000,0.08490799703973419,2000-01-01
+California,latino_percent_2000,0.43444494018627333,2000-01-01
+California,asian_pacific_islander_percent_2000,0.11098170845637298,2000-01-01
+California,american_indian_alaska_native_percent_2000,0.008631781365884732,2000-01-01
+California,white_percent_2018,0.22856094,2018-01-01
+California,black_percent_2018,0.054151188,2018-01-01
+California,latino_percent_2018,0.54621557,2018-01-01
+California,asian_percent_2018,0.1166603,2018-01-01
+California,pacific_islander_percent_2018,0.0045237053,2018-01-01
+California,american_indian_alaska_native_percent_2018,0.005073545299999999,2018-01-01
+California,two_or_more_races_percent_2018,0.044814749,2018-01-01
+California,white_enrollment_2018,1433702,2018-01-01
+California,black_enrollment_2018,339676,2018-01-01
+California,latino_enrollment_2018,3426265,2018-01-01
+California,asian_enrollment_2018,731779,2018-01-01
+California,pacific_islander_enrollment_2018,28376,2018-01-01
+California,american_indian_alaska_native_enrollment_2018,31825,2018-01-01
+California,two_or_more_races_enrollment_2018,281111,2018-01-01
+California,white_enrollment_2000,2217040,2000-01-01
+California,black_enrollment_2000,521404,2000-01-01
+California,latino_enrollment_2000,2667846,2000-01-01
+California,asian_pacific_islander_enrollment_2000,681518,2000-01-01
+California,american_indian_alaska_native_enrollment_2000,53006,2000-01-01
+Colorado,fall_1990,574213,1990-01-01
+Colorado,fall_2000,724508,2000-01-01
+Colorado,fall_2008,818443,2008-01-01
+Colorado,fall_2009,832368,2009-01-01
+Colorado,fall_2010,843316,2010-01-01
+Colorado,fall_2011,854265,2011-01-01
+Colorado,fall_2012,863561,2012-01-01
+Colorado,fall_2013,876999,2013-01-01
+Colorado,fall_2014,889006,2014-01-01
+Colorado,fall_2015,899112,2015-01-01
+Colorado,fall_2016,905019,2016-01-01
+Colorado,fall_2017,910280,2017-01-01
+Colorado,fall_2018,911536,2018-01-01
+Colorado,white_percent_2000,0.6822671385271109,2000-01-01
+Colorado,black_percent_2000,0.05654457921789684,2000-01-01
+Colorado,latino_percent_2000,0.22028742263715514,2000-01-01
+Colorado,asian_pacific_islander_percent_2000,0.02889133039248704,2000-01-01
+Colorado,american_indian_alaska_native_percent_2000,0.012009529225350169,2000-01-01
+Colorado,white_percent_2018,0.53386153,2018-01-01
+Colorado,black_percent_2018,0.045127126000000004,2018-01-01
+Colorado,latino_percent_2018,0.33564006,2018-01-01
+Colorado,asian_percent_2018,0.031873673,2018-01-01
+Colorado,pacific_islander_percent_2018,0.0026724123,2018-01-01
+Colorado,american_indian_alaska_native_percent_2018,0.007134112099999999,2018-01-01
+Colorado,two_or_more_races_percent_2018,0.043691088,2018-01-01
+Colorado,white_enrollment_2018,486634,2018-01-01
+Colorado,black_enrollment_2018,41135,2018-01-01
+Colorado,latino_enrollment_2018,305948,2018-01-01
+Colorado,asian_enrollment_2018,29054,2018-01-01
+Colorado,pacific_islander_enrollment_2018,2436,2018-01-01
+Colorado,american_indian_alaska_native_enrollment_2018,6503,2018-01-01
+Colorado,two_or_more_races_enrollment_2018,39826,2018-01-01
+Colorado,white_enrollment_2000,494308,2000-01-01
+Colorado,black_enrollment_2000,40967,2000-01-01
+Colorado,latino_enrollment_2000,159600,2000-01-01
+Colorado,asian_pacific_islander_enrollment_2000,20932,2000-01-01
+Colorado,american_indian_alaska_native_enrollment_2000,8701,2000-01-01
+Connecticut,fall_1990,469123,1990-01-01
+Connecticut,fall_2000,562179,2000-01-01
+Connecticut,fall_2008,567198,2008-01-01
+Connecticut,fall_2009,563968,2009-01-01
+Connecticut,fall_2010,560546,2010-01-01
+Connecticut,fall_2011,554437,2011-01-01
+Connecticut,fall_2012,550954,2012-01-01
+Connecticut,fall_2013,546200,2013-01-01
+Connecticut,fall_2014,542678,2014-01-01
+Connecticut,fall_2015,537933,2015-01-01
+Connecticut,fall_2016,535118,2016-01-01
+Connecticut,fall_2017,531288,2017-01-01
+Connecticut,fall_2018,526634,2018-01-01
+Connecticut,white_percent_2000,0.700748338162756,2000-01-01
+Connecticut,black_percent_2000,0.13724454310815595,2000-01-01
+Connecticut,latino_percent_2000,0.13149192694853418,2000-01-01
+Connecticut,asian_pacific_islander_percent_2000,0.02774205368752657,2000-01-01
+Connecticut,american_indian_alaska_native_percent_2000,0.00277313809302731,2000-01-01
+Connecticut,white_percent_2018,0.52424264,2018-01-01
+Connecticut,black_percent_2018,0.12704839,2018-01-01
+Connecticut,latino_percent_2018,0.25767041,2018-01-01
+Connecticut,asian_percent_2018,0.051836758999999996,2018-01-01
+Connecticut,pacific_islander_percent_2018,0.0010500651,2018-01-01
+Connecticut,american_indian_alaska_native_percent_2018,0.0025577536,2018-01-01
+Connecticut,two_or_more_races_percent_2018,0.03559398,2018-01-01
+Connecticut,white_enrollment_2018,276084,2018-01-01
+Connecticut,black_enrollment_2018,66908,2018-01-01
+Connecticut,latino_enrollment_2018,135698,2018-01-01
+Connecticut,asian_enrollment_2018,27299,2018-01-01
+Connecticut,pacific_islander_enrollment_2018,553,2018-01-01
+Connecticut,american_indian_alaska_native_enrollment_2018,1347,2018-01-01
+Connecticut,two_or_more_races_enrollment_2018,18745,2018-01-01
+Connecticut,white_enrollment_2000,393946,2000-01-01
+Connecticut,black_enrollment_2000,77156,2000-01-01
+Connecticut,latino_enrollment_2000,73922,2000-01-01
+Connecticut,asian_pacific_islander_enrollment_2000,15596,2000-01-01
+Connecticut,american_indian_alaska_native_enrollment_2000,1559,2000-01-01
+Delaware,fall_1990,99658,1990-01-01
+Delaware,fall_2000,114676,2000-01-01
+Delaware,fall_2008,125430,2008-01-01
+Delaware,fall_2009,126801,2009-01-01
+Delaware,fall_2010,129403,2010-01-01
+Delaware,fall_2011,128946,2011-01-01
+Delaware,fall_2012,129026,2012-01-01
+Delaware,fall_2013,131687,2013-01-01
+Delaware,fall_2014,134042,2014-01-01
+Delaware,fall_2015,134847,2015-01-01
+Delaware,fall_2016,136264,2016-01-01
+Delaware,fall_2017,136293,2017-01-01
+Delaware,fall_2018,138405,2018-01-01
+Delaware,white_percent_2000,0.6067561677273123,2000-01-01
+Delaware,black_percent_2000,0.30814227181588355,2000-01-01
+Delaware,latino_percent_2000,0.059654781623223775,2000-01-01
+Delaware,asian_pacific_islander_percent_2000,0.022840205736204343,2000-01-01
+Delaware,american_indian_alaska_native_percent_2000,0.0026065730973759914,2000-01-01
+Delaware,white_percent_2018,0.4354467,2018-01-01
+Delaware,black_percent_2018,0.30135472,2018-01-01
+Delaware,latino_percent_2018,0.17683610000000002,2018-01-01
+Delaware,asian_percent_2018,0.040352588,2018-01-01
+Delaware,pacific_islander_percent_2018,0.0012282793,2018-01-01
+Delaware,american_indian_alaska_native_percent_2018,0.004313428,2018-01-01
+Delaware,two_or_more_races_percent_2018,0.040468190999999994,2018-01-01
+Delaware,white_enrollment_2018,60268,2018-01-01
+Delaware,black_enrollment_2018,41709,2018-01-01
+Delaware,latino_enrollment_2018,24475,2018-01-01
+Delaware,asian_enrollment_2018,5585,2018-01-01
+Delaware,pacific_islander_enrollment_2018,170,2018-01-01
+Delaware,american_indian_alaska_native_enrollment_2018,597,2018-01-01
+Delaware,two_or_more_races_enrollment_2018,5601,2018-01-01
+Delaware,white_enrollment_2000,69580,2000-01-01
+Delaware,black_enrollment_2000,35337,2000-01-01
+Delaware,latino_enrollment_2000,6841,2000-01-01
+Delaware,asian_pacific_islander_enrollment_2000,2619,2000-01-01
+Delaware,american_indian_alaska_native_enrollment_2000,299,2000-01-01
+District of Columbia,fall_1990,80694,1990-01-01
+District of Columbia,fall_2000,68925,2000-01-01
+District of Columbia,fall_2008,68681,2008-01-01
+District of Columbia,fall_2009,69433,2009-01-01
+District of Columbia,fall_2010,71284,2010-01-01
+District of Columbia,fall_2011,73911,2011-01-01
+District of Columbia,fall_2012,76140,2012-01-01
+District of Columbia,fall_2013,78153,2013-01-01
+District of Columbia,fall_2014,80958,2014-01-01
+District of Columbia,fall_2015,84024,2015-01-01
+District of Columbia,fall_2016,85850,2016-01-01
+District of Columbia,fall_2017,87315,2017-01-01
+District of Columbia,fall_2018,88493,2018-01-01
+District of Columbia,white_percent_2000,0.045165034457743926,2000-01-01
+District of Columbia,black_percent_2000,0.8461371055495104,2000-01-01
+District of Columbia,latino_percent_2000,0.09198404062386652,2000-01-01
+District of Columbia,asian_pacific_islander_percent_2000,0.01613347841857091,2000-01-01
+District of Columbia,american_indian_alaska_native_percent_2000,5.803409503083062e-4,2000-01-01
+District of Columbia,white_percent_2018,0.11903765999999999,2018-01-01
+District of Columbia,black_percent_2018,0.67425672,2018-01-01
+District of Columbia,latino_percent_2018,0.16375307,2018-01-01
+District of Columbia,asian_percent_2018,0.015334546,2018-01-01
+District of Columbia,pacific_islander_percent_2018,9.718283e-4,2018-01-01
+District of Columbia,american_indian_alaska_native_percent_2018,0.0016611483,2018-01-01
+District of Columbia,two_or_more_races_percent_2018,0.024985027,2018-01-01
+District of Columbia,white_enrollment_2018,10534,2018-01-01
+District of Columbia,black_enrollment_2018,59667,2018-01-01
+District of Columbia,latino_enrollment_2018,14491,2018-01-01
+District of Columbia,asian_enrollment_2018,1357,2018-01-01
+District of Columbia,pacific_islander_enrollment_2018,86,2018-01-01
+District of Columbia,american_indian_alaska_native_enrollment_2018,147,2018-01-01
+District of Columbia,two_or_more_races_enrollment_2018,2211,2018-01-01
+District of Columbia,white_enrollment_2000,3113,2000-01-01
+District of Columbia,black_enrollment_2000,58320,2000-01-01
+District of Columbia,latino_enrollment_2000,6340,2000-01-01
+District of Columbia,asian_pacific_islander_enrollment_2000,1112,2000-01-01
+District of Columbia,american_indian_alaska_native_enrollment_2000,40,2000-01-01
+Florida,fall_1990,1861592,1990-01-01
+Florida,fall_2000,2434821,2000-01-01
+Florida,fall_2008,2631020,2008-01-01
+Florida,fall_2009,2634522,2009-01-01
+Florida,fall_2010,2643347,2010-01-01
+Florida,fall_2011,2668156,2011-01-01
+Florida,fall_2012,2692162,2012-01-01
+Florida,fall_2013,2720744,2013-01-01
+Florida,fall_2014,2756944,2014-01-01
+Florida,fall_2015,2792234,2015-01-01
+Florida,fall_2016,2816791,2016-01-01
+Florida,fall_2017,2832424,2017-01-01
+Florida,fall_2018,2846444,2018-01-01
+Florida,white_percent_2000,0.5326699580790538,2000-01-01
+Florida,black_percent_2000,0.25191338500858995,2000-01-01
+Florida,latino_percent_2000,0.19386599672008742,2000-01-01
+Florida,asian_pacific_islander_percent_2000,0.018842863602704263,2000-01-01
+Florida,american_indian_alaska_native_percent_2000,0.0027077965895644894,2000-01-01
+Florida,white_percent_2018,0.37371330999999997,2018-01-01
+Florida,black_percent_2018,0.21933191000000002,2018-01-01
+Florida,latino_percent_2018,0.33870998,2018-01-01
+Florida,asian_percent_2018,0.027730741,2018-01-01
+Florida,pacific_islander_percent_2018,0.0017000159000000001,2018-01-01
+Florida,american_indian_alaska_native_percent_2018,0.00285479,2018-01-01
+Florida,two_or_more_races_percent_2018,0.035959253000000004,2018-01-01
+Florida,white_enrollment_2018,1063754,2018-01-01
+Florida,black_enrollment_2018,624316,2018-01-01
+Florida,latino_enrollment_2018,964119,2018-01-01
+Florida,asian_enrollment_2018,78934,2018-01-01
+Florida,pacific_islander_enrollment_2018,4839,2018-01-01
+Florida,american_indian_alaska_native_enrollment_2018,8126,2018-01-01
+Florida,two_or_more_races_enrollment_2018,102356,2018-01-01
+Florida,white_enrollment_2000,1296956,2000-01-01
+Florida,black_enrollment_2000,613364,2000-01-01
+Florida,latino_enrollment_2000,472029,2000-01-01
+Florida,asian_pacific_islander_enrollment_2000,45879,2000-01-01
+Florida,american_indian_alaska_native_enrollment_2000,6593,2000-01-01
+Georgia,fall_1990,1151687,1990-01-01
+Georgia,fall_2000,1444937,2000-01-01
+Georgia,fall_2008,1655792,2008-01-01
+Georgia,fall_2009,1667685,2009-01-01
+Georgia,fall_2010,1677067,2010-01-01
+Georgia,fall_2011,1685016,2011-01-01
+Georgia,fall_2012,1703332,2012-01-01
+Georgia,fall_2013,1723909,2013-01-01
+Georgia,fall_2014,1744437,2014-01-01
+Georgia,fall_2015,1757237,2015-01-01
+Georgia,fall_2016,1764346,2016-01-01
+Georgia,fall_2017,1768642,2017-01-01
+Georgia,fall_2018,1767202,2018-01-01
+Georgia,white_percent_2000,0.5466778136347813,2000-01-01
+Georgia,black_percent_2000,0.38188862213369856,2000-01-01
+Georgia,latino_percent_2000,0.047586849807292636,2000-01-01
+Georgia,asian_pacific_islander_percent_2000,0.02223418737287508,2000-01-01
+Georgia,american_indian_alaska_native_percent_2000,0.001612527051352412,2000-01-01
+Georgia,white_percent_2018,0.39019422,2018-01-01
+Georgia,black_percent_2018,0.36593157,2018-01-01
+Georgia,latino_percent_2018,0.16061944,2018-01-01
+Georgia,asian_percent_2018,0.042282659,2018-01-01
+Georgia,pacific_islander_percent_2018,0.0010049785,2018-01-01
+Georgia,american_indian_alaska_native_percent_2018,0.0019216818,2018-01-01
+Georgia,two_or_more_races_percent_2018,0.038045453,2018-01-01
+Georgia,white_enrollment_2018,689552,2018-01-01
+Georgia,black_enrollment_2018,646675,2018-01-01
+Georgia,latino_enrollment_2018,283847,2018-01-01
+Georgia,asian_enrollment_2018,74722,2018-01-01
+Georgia,pacific_islander_enrollment_2018,1776,2018-01-01
+Georgia,american_indian_alaska_native_enrollment_2018,3396,2018-01-01
+Georgia,two_or_more_races_enrollment_2018,67234,2018-01-01
+Georgia,white_enrollment_2000,789915,2000-01-01
+Georgia,black_enrollment_2000,551805,2000-01-01
+Georgia,latino_enrollment_2000,68760,2000-01-01
+Georgia,asian_pacific_islander_enrollment_2000,32127,2000-01-01
+Georgia,american_indian_alaska_native_enrollment_2000,2330,2000-01-01
+Hawaii,fall_1990,171708,1990-01-01
+Hawaii,fall_2000,184360,2000-01-01
+Hawaii,fall_2008,179478,2008-01-01
+Hawaii,fall_2009,180196,2009-01-01
+Hawaii,fall_2010,179601,2010-01-01
+Hawaii,fall_2011,182706,2011-01-01
+Hawaii,fall_2012,184760,2012-01-01
+Hawaii,fall_2013,186825,2013-01-01
+Hawaii,fall_2014,182384,2014-01-01
+Hawaii,fall_2015,181995,2015-01-01
+Hawaii,fall_2016,181550,2016-01-01
+Hawaii,fall_2017,180837,2017-01-01
+Hawaii,fall_2018,181278,2018-01-01
+Hawaii,white_percent_2000,0.20401388587546104,2000-01-01
+Hawaii,black_percent_2000,0.023204599696246473,2000-01-01
+Hawaii,latino_percent_2000,0.045085701887611206,2000-01-01
+Hawaii,asian_pacific_islander_percent_2000,0.7234866565415491,2000-01-01
+Hawaii,american_indian_alaska_native_percent_2000,0.004209155999132133,2000-01-01
+Hawaii,white_percent_2018,0.11981597000000001,2018-01-01
+Hawaii,black_percent_2018,0.015980979,2018-01-01
+Hawaii,latino_percent_2018,0.15211443,2018-01-01
+Hawaii,asian_percent_2018,0.27715443,2018-01-01
+Hawaii,pacific_islander_percent_2018,0.27819702,2018-01-01
+Hawaii,american_indian_alaska_native_percent_2018,0.0022231048,2018-01-01
+Hawaii,two_or_more_races_percent_2018,0.15451406,2018-01-01
+Hawaii,white_enrollment_2018,21720,2018-01-01
+Hawaii,black_enrollment_2018,2897,2018-01-01
+Hawaii,latino_enrollment_2018,27575,2018-01-01
+Hawaii,asian_enrollment_2018,50242,2018-01-01
+Hawaii,pacific_islander_enrollment_2018,50431,2018-01-01
+Hawaii,american_indian_alaska_native_enrollment_2018,403,2018-01-01
+Hawaii,two_or_more_races_enrollment_2018,28010,2018-01-01
+Hawaii,white_enrollment_2000,37612,2000-01-01
+Hawaii,black_enrollment_2000,4278,2000-01-01
+Hawaii,latino_enrollment_2000,8312,2000-01-01
+Hawaii,asian_pacific_islander_enrollment_2000,133382,2000-01-01
+Hawaii,american_indian_alaska_native_enrollment_2000,776,2000-01-01
+Idaho,fall_1990,220840,1990-01-01
+Idaho,fall_2000,245117,2000-01-01
+Idaho,fall_2008,275051,2008-01-01
+Idaho,fall_2009,276299,2009-01-01
+Idaho,fall_2010,275859,2010-01-01
+Idaho,fall_2011,279873,2011-01-01
+Idaho,fall_2012,284834,2012-01-01
+Idaho,fall_2013,296476,2013-01-01
+Idaho,fall_2014,290885,2014-01-01
+Idaho,fall_2015,292277,2015-01-01
+Idaho,fall_2016,297200,2016-01-01
+Idaho,fall_2017,301186,2017-01-01
+Idaho,fall_2018,310522,2018-01-01
+Idaho,white_percent_2000,0.8601561575289071,2000-01-01
+Idaho,black_percent_2000,0.0074568689313453795,2000-01-01
+Idaho,latino_percent_2000,0.10661241015636161,2000-01-01
+Idaho,asian_pacific_islander_percent_2000,0.012264855576733916,2000-01-01
+Idaho,american_indian_alaska_native_percent_2000,0.013509707806652,2000-01-01
+Idaho,white_percent_2018,0.7504106,2018-01-01
+Idaho,black_percent_2018,0.011100663,2018-01-01
+Idaho,latino_percent_2018,0.18308848,2018-01-01
+Idaho,asian_percent_2018,0.012063557,2018-01-01
+Idaho,pacific_islander_percent_2018,0.0032493672,2018-01-01
+Idaho,american_indian_alaska_native_percent_2018,0.011419481,2018-01-01
+Idaho,two_or_more_races_percent_2018,0.028667856000000002,2018-01-01
+Idaho,white_enrollment_2018,233019,2018-01-01
+Idaho,black_enrollment_2018,3447,2018-01-01
+Idaho,latino_enrollment_2018,56853,2018-01-01
+Idaho,asian_enrollment_2018,3746,2018-01-01
+Idaho,pacific_islander_enrollment_2018,1009,2018-01-01
+Idaho,american_indian_alaska_native_enrollment_2018,3546,2018-01-01
+Idaho,two_or_more_races_enrollment_2018,8902,2018-01-01
+Idaho,white_enrollment_2000,210839,2000-01-01
+Idaho,black_enrollment_2000,1828,2000-01-01
+Idaho,latino_enrollment_2000,26133,2000-01-01
+Idaho,asian_pacific_islander_enrollment_2000,3006,2000-01-01
+Idaho,american_indian_alaska_native_enrollment_2000,3311,2000-01-01
+Illinois,fall_1990,1821407,1990-01-01
+Illinois,fall_2000,2048792,2000-01-01
+Illinois,fall_2008,2119707,2008-01-01
+Illinois,fall_2009,2104175,2009-01-01
+Illinois,fall_2010,2091654,2010-01-01
+Illinois,fall_2011,2083097,2011-01-01
+Illinois,fall_2012,2072880,2012-01-01
+Illinois,fall_2013,2066990,2013-01-01
+Illinois,fall_2014,2050239,2014-01-01
+Illinois,fall_2015,2041779,2015-01-01
+Illinois,fall_2016,2026718,2016-01-01
+Illinois,fall_2017,2005153,2017-01-01
+Illinois,fall_2018,1982327,2018-01-01
+Illinois,white_percent_2000,0.5976731654555465,2000-01-01
+Illinois,black_percent_2000,0.21308556456682765,2000-01-01
+Illinois,latino_percent_2000,0.1539668253292672,2000-01-01
+Illinois,asian_pacific_islander_percent_2000,0.03357881131906021,2000-01-01
+Illinois,american_indian_alaska_native_percent_2000,0.001695633329298435,2000-01-01
+Illinois,white_percent_2018,0.47617674,2018-01-01
+Illinois,black_percent_2018,0.16698809,2018-01-01
+Illinois,latino_percent_2018,0.26367194,2018-01-01
+Illinois,asian_percent_2018,0.051479397999999996,2018-01-01
+Illinois,pacific_islander_percent_2018,0.0010422095,2018-01-01
+Illinois,american_indian_alaska_native_percent_2018,0.0025560869000000003,2018-01-01
+Illinois,two_or_more_races_percent_2018,0.038085543,2018-01-01
+Illinois,white_enrollment_2018,943938,2018-01-01
+Illinois,black_enrollment_2018,331025,2018-01-01
+Illinois,latino_enrollment_2018,522684,2018-01-01
+Illinois,asian_enrollment_2018,102049,2018-01-01
+Illinois,pacific_islander_enrollment_2018,2066,2018-01-01
+Illinois,american_indian_alaska_native_enrollment_2018,5067,2018-01-01
+Illinois,two_or_more_races_enrollment_2018,75498,2018-01-01
+Illinois,white_enrollment_2000,1224508,2000-01-01
+Illinois,black_enrollment_2000,436568,2000-01-01
+Illinois,latino_enrollment_2000,315446,2000-01-01
+Illinois,asian_pacific_islander_enrollment_2000,68796,2000-01-01
+Illinois,american_indian_alaska_native_enrollment_2000,3474,2000-01-01
+Indiana,fall_1990,954525,1990-01-01
+Indiana,fall_2000,989267,2000-01-01
+Indiana,fall_2008,1046147,2008-01-01
+Indiana,fall_2009,1046661,2009-01-01
+Indiana,fall_2010,1047232,2010-01-01
+Indiana,fall_2011,1040765,2011-01-01
+Indiana,fall_2012,1041369,2012-01-01
+Indiana,fall_2013,1047385,2013-01-01
+Indiana,fall_2014,1046269,2014-01-01
+Indiana,fall_2015,1046757,2015-01-01
+Indiana,fall_2016,1049547,2016-01-01
+Indiana,fall_2017,1054187,2017-01-01
+Indiana,fall_2018,1055706,2018-01-01
+Indiana,white_percent_2000,0.8360806536556865,2000-01-01
+Indiana,black_percent_2000,0.11684307674267917,2000-01-01
+Indiana,latino_percent_2000,0.03513409423340716,2000-01-01
+Indiana,asian_pacific_islander_percent_2000,0.009812315583153992,2000-01-01
+Indiana,american_indian_alaska_native_percent_2000,0.0021298597850731905,2000-01-01
+Indiana,white_percent_2018,0.67212368,2018-01-01
+Indiana,black_percent_2018,0.12670194,2018-01-01
+Indiana,latino_percent_2018,0.12304562000000001,2018-01-01
+Indiana,asian_percent_2018,0.025361227,2018-01-01
+Indiana,pacific_islander_percent_2018,7.966233e-4,2018-01-01
+Indiana,american_indian_alaska_native_percent_2018,0.0018954141,2018-01-01
+Indiana,two_or_more_races_percent_2018,0.050075495,2018-01-01
+Indiana,white_enrollment_2018,709565,2018-01-01
+Indiana,black_enrollment_2018,133760,2018-01-01
+Indiana,latino_enrollment_2018,129900,2018-01-01
+Indiana,asian_enrollment_2018,26774,2018-01-01
+Indiana,pacific_islander_enrollment_2018,841,2018-01-01
+Indiana,american_indian_alaska_native_enrollment_2018,2001,2018-01-01
+Indiana,two_or_more_races_enrollment_2018,52865,2018-01-01
+Indiana,white_enrollment_2000,827107,2000-01-01
+Indiana,black_enrollment_2000,115589,2000-01-01
+Indiana,latino_enrollment_2000,34757,2000-01-01
+Indiana,asian_pacific_islander_enrollment_2000,9707,2000-01-01
+Indiana,american_indian_alaska_native_enrollment_2000,2107,2000-01-01
+Iowa,fall_1990,483652,1990-01-01
+Iowa,fall_2000,495080,2000-01-01
+Iowa,fall_2008,487559,2008-01-01
+Iowa,fall_2009,491842,2009-01-01
+Iowa,fall_2010,495775,2010-01-01
+Iowa,fall_2011,495870,2011-01-01
+Iowa,fall_2012,499825,2012-01-01
+Iowa,fall_2013,502964,2013-01-01
+Iowa,fall_2014,505311,2014-01-01
+Iowa,fall_2015,508014,2015-01-01
+Iowa,fall_2016,509831,2016-01-01
+Iowa,fall_2017,511850,2017-01-01
+Iowa,fall_2018,514833,2018-01-01
+Iowa,white_percent_2000,0.9022562010180173,2000-01-01
+Iowa,black_percent_2000,0.039838005978831706,2000-01-01
+Iowa,latino_percent_2000,0.03562050577684415,2000-01-01
+Iowa,asian_pacific_islander_percent_2000,0.01711036600145431,2000-01-01
+Iowa,american_indian_alaska_native_percent_2000,0.005174921224852549,2000-01-01
+Iowa,white_percent_2018,0.7525857899999999,2018-01-01
+Iowa,black_percent_2018,0.062983531,2018-01-01
+Iowa,latino_percent_2018,0.11039114,2018-01-01
+Iowa,asian_percent_2018,0.025476222000000003,2018-01-01
+Iowa,pacific_islander_percent_2018,0.0030203969,2018-01-01
+Iowa,american_indian_alaska_native_percent_2018,0.0037546156000000004,2018-01-01
+Iowa,two_or_more_races_percent_2018,0.041788308,2018-01-01
+Iowa,white_enrollment_2018,387456,2018-01-01
+Iowa,black_enrollment_2018,32426,2018-01-01
+Iowa,latino_enrollment_2018,56833,2018-01-01
+Iowa,asian_enrollment_2018,13116,2018-01-01
+Iowa,pacific_islander_enrollment_2018,1555,2018-01-01
+Iowa,american_indian_alaska_native_enrollment_2018,1933,2018-01-01
+Iowa,two_or_more_races_enrollment_2018,21514,2018-01-01
+Iowa,white_enrollment_2000,446689,2000-01-01
+Iowa,black_enrollment_2000,19723,2000-01-01
+Iowa,latino_enrollment_2000,17635,2000-01-01
+Iowa,asian_pacific_islander_enrollment_2000,8471,2000-01-01
+Iowa,american_indian_alaska_native_enrollment_2000,2562,2000-01-01
+Kansas,fall_1990,437034,1990-01-01
+Kansas,fall_2000,470610,2000-01-01
+Kansas,fall_2008,471060,2008-01-01
+Kansas,fall_2009,474489,2009-01-01
+Kansas,fall_2010,483701,2010-01-01
+Kansas,fall_2011,486108,2011-01-01
+Kansas,fall_2012,489043,2012-01-01
+Kansas,fall_2013,496440,2013-01-01
+Kansas,fall_2014,497275,2014-01-01
+Kansas,fall_2015,495884,2015-01-01
+Kansas,fall_2016,494347,2016-01-01
+Kansas,fall_2017,497088,2017-01-01
+Kansas,fall_2018,497733,2018-01-01
+Kansas,white_percent_2000,0.7872642647966628,2000-01-01
+Kansas,black_percent_2000,0.08869346787336889,2000-01-01
+Kansas,latino_percent_2000,0.08890706869188722,2000-01-01
+Kansas,asian_pacific_islander_percent_2000,0.022097004675721912,2000-01-01
+Kansas,american_indian_alaska_native_percent_2000,0.013038193962359263,2000-01-01
+Kansas,white_percent_2018,0.63751851,2018-01-01
+Kansas,black_percent_2018,0.069053087,2018-01-01
+Kansas,latino_percent_2018,0.20131878,2018-01-01
+Kansas,asian_percent_2018,0.028288259,2018-01-01
+Kansas,pacific_islander_percent_2018,0.0020292004,2018-01-01
+Kansas,american_indian_alaska_native_percent_2018,0.0081087651,2018-01-01
+Kansas,two_or_more_races_percent_2018,0.053683401,2018-01-01
+Kansas,white_enrollment_2018,317314,2018-01-01
+Kansas,black_enrollment_2018,34370,2018-01-01
+Kansas,latino_enrollment_2018,100203,2018-01-01
+Kansas,asian_enrollment_2018,14080,2018-01-01
+Kansas,pacific_islander_enrollment_2018,1010,2018-01-01
+Kansas,american_indian_alaska_native_enrollment_2018,4036,2018-01-01
+Kansas,two_or_more_races_enrollment_2018,26720,2018-01-01
+Kansas,white_enrollment_2000,370494,2000-01-01
+Kansas,black_enrollment_2000,41740,2000-01-01
+Kansas,latino_enrollment_2000,41841,2000-01-01
+Kansas,asian_pacific_islander_enrollment_2000,10399,2000-01-01
+Kansas,american_indian_alaska_native_enrollment_2000,6136,2000-01-01
+Kentucky,fall_1990,636401,1990-01-01
+Kentucky,fall_2000,665850,2000-01-01
+Kentucky,fall_2008,670030,2008-01-01
+Kentucky,fall_2009,680089,2009-01-01
+Kentucky,fall_2010,673128,2010-01-01
+Kentucky,fall_2011,681987,2011-01-01
+Kentucky,fall_2012,685167,2012-01-01
+Kentucky,fall_2013,677389,2013-01-01
+Kentucky,fall_2014,688640,2014-01-01
+Kentucky,fall_2015,686598,2015-01-01
+Kentucky,fall_2016,684017,2016-01-01
+Kentucky,fall_2017,680978,2017-01-01
+Kentucky,fall_2018,677821,2018-01-01
+Kentucky,white_percent_2000,0.875374136503089,2000-01-01
+Kentucky,black_percent_2000,0.10660492277073913,2000-01-01
+Kentucky,latino_percent_2000,0.009695185005529188,2000-01-01
+Kentucky,asian_pacific_islander_percent_2000,0.006432262381403213,2000-01-01
+Kentucky,american_indian_alaska_native_percent_2000,0.001893493339239452,2000-01-01
+Kentucky,white_percent_2018,0.76201682,2018-01-01
+Kentucky,black_percent_2018,0.10523721999999999,2018-01-01
+Kentucky,latino_percent_2018,0.070618939,2018-01-01
+Kentucky,asian_percent_2018,0.018494558,2018-01-01
+Kentucky,pacific_islander_percent_2018,0.0013292595,2018-01-01
+Kentucky,american_indian_alaska_native_percent_2018,0.001228938,2018-01-01
+Kentucky,two_or_more_races_percent_2018,0.041074266,2018-01-01
+Kentucky,white_enrollment_2018,516511,2018-01-01
+Kentucky,black_enrollment_2018,71332,2018-01-01
+Kentucky,latino_enrollment_2018,47867,2018-01-01
+Kentucky,asian_enrollment_2018,12536,2018-01-01
+Kentucky,pacific_islander_enrollment_2018,901,2018-01-01
+Kentucky,american_indian_alaska_native_enrollment_2018,833,2018-01-01
+Kentucky,two_or_more_races_enrollment_2018,27841,2018-01-01
+Kentucky,white_enrollment_2000,582868,2000-01-01
+Kentucky,black_enrollment_2000,70983,2000-01-01
+Kentucky,latino_enrollment_2000,6456,2000-01-01
+Kentucky,asian_pacific_islander_enrollment_2000,4283,2000-01-01
+Kentucky,american_indian_alaska_native_enrollment_2000,1261,2000-01-01
+Louisiana,fall_1990,784757,1990-01-01
+Louisiana,fall_2000,743089,2000-01-01
+Louisiana,fall_2008,684873,2008-01-01
+Louisiana,fall_2009,690915,2009-01-01
+Louisiana,fall_2010,696558,2010-01-01
+Louisiana,fall_2011,703390,2011-01-01
+Louisiana,fall_2012,710903,2012-01-01
+Louisiana,fall_2013,711491,2013-01-01
+Louisiana,fall_2014,716800,2014-01-01
+Louisiana,fall_2015,718711,2015-01-01
+Louisiana,fall_2016,716293,2016-01-01
+Louisiana,fall_2017,715135,2017-01-01
+Louisiana,fall_2018,711783,2018-01-01
+Louisiana,white_percent_2000,0.48876648692148583,2000-01-01
+Louisiana,black_percent_2000,0.4781257695915294,2000-01-01
+Louisiana,latino_percent_2000,0.014110019122877609,2000-01-01
+Louisiana,asian_pacific_islander_percent_2000,0.012639132055514212,2000-01-01
+Louisiana,american_indian_alaska_native_percent_2000,0.006358592308592914,2000-01-01
+Louisiana,white_percent_2018,0.44321935,2018-01-01
+Louisiana,black_percent_2018,0.43252649,2018-01-01
+Louisiana,latino_percent_2018,0.074200985,2018-01-01
+Louisiana,asian_percent_2018,0.01587984,2018-01-01
+Louisiana,pacific_islander_percent_2018,8.274993999999999e-4,2018-01-01
+Louisiana,american_indian_alaska_native_percent_2018,0.0063530599,2018-01-01
+Louisiana,two_or_more_races_percent_2018,0.026992777000000003,2018-01-01
+Louisiana,white_enrollment_2018,315476,2018-01-01
+Louisiana,black_enrollment_2018,307865,2018-01-01
+Louisiana,latino_enrollment_2018,52815,2018-01-01
+Louisiana,asian_enrollment_2018,11303,2018-01-01
+Louisiana,pacific_islander_enrollment_2018,589,2018-01-01
+Louisiana,american_indian_alaska_native_enrollment_2018,4522,2018-01-01
+Louisiana,two_or_more_races_enrollment_2018,19213,2018-01-01
+Louisiana,white_enrollment_2000,363197,2000-01-01
+Louisiana,black_enrollment_2000,355290,2000-01-01
+Louisiana,latino_enrollment_2000,10485,2000-01-01
+Louisiana,asian_pacific_islander_enrollment_2000,9392,2000-01-01
+Louisiana,american_indian_alaska_native_enrollment_2000,4725,2000-01-01
+Maine,fall_1990,215149,1990-01-01
+Maine,fall_2000,207037,2000-01-01
+Maine,fall_2008,192935,2008-01-01
+Maine,fall_2009,189225,2009-01-01
+Maine,fall_2010,189077,2010-01-01
+Maine,fall_2011,188969,2011-01-01
+Maine,fall_2012,185739,2012-01-01
+Maine,fall_2013,183995,2013-01-01
+Maine,fall_2014,182470,2014-01-01
+Maine,fall_2015,181613,2015-01-01
+Maine,fall_2016,180512,2016-01-01
+Maine,fall_2017,180473,2017-01-01
+Maine,fall_2018,180461,2018-01-01
+Maine,white_percent_2000,0.9648903336118664,2000-01-01
+Maine,black_percent_2000,0.01195921501953757,2000-01-01
+Maine,latino_percent_2000,0.006110018982114308,2000-01-01
+Maine,asian_pacific_islander_percent_2000,0.010389447296859982,2000-01-01
+Maine,american_indian_alaska_native_percent_2000,0.0066509850896216615,2000-01-01
+Maine,white_percent_2018,0.88816974,2018-01-01
+Maine,black_percent_2018,0.037653565,2018-01-01
+Maine,latino_percent_2018,0.023390095,2018-01-01
+Maine,asian_percent_2018,0.014546079,2018-01-01
+Maine,pacific_islander_percent_2018,0.0010639418,2018-01-01
+Maine,american_indian_alaska_native_percent_2018,0.0083065039,2018-01-01
+Maine,two_or_more_races_percent_2018,0.026870072000000002,2018-01-01
+Maine,white_enrollment_2018,160280,2018-01-01
+Maine,black_enrollment_2018,6795,2018-01-01
+Maine,latino_enrollment_2018,4221,2018-01-01
+Maine,asian_enrollment_2018,2625,2018-01-01
+Maine,pacific_islander_enrollment_2018,192,2018-01-01
+Maine,american_indian_alaska_native_enrollment_2018,1499,2018-01-01
+Maine,two_or_more_races_enrollment_2018,4849,2018-01-01
+Maine,white_enrollment_2000,199768,2000-01-01
+Maine,black_enrollment_2000,2476,2000-01-01
+Maine,latino_enrollment_2000,1265,2000-01-01
+Maine,asian_pacific_islander_enrollment_2000,2151,2000-01-01
+Maine,american_indian_alaska_native_enrollment_2000,1377,2000-01-01
+Maryland,fall_1990,715176,1990-01-01
+Maryland,fall_2000,852920,2000-01-01
+Maryland,fall_2008,843861,2008-01-01
+Maryland,fall_2009,848412,2009-01-01
+Maryland,fall_2010,852211,2010-01-01
+Maryland,fall_2011,854086,2011-01-01
+Maryland,fall_2012,859638,2012-01-01
+Maryland,fall_2013,866169,2013-01-01
+Maryland,fall_2014,874514,2014-01-01
+Maryland,fall_2015,879601,2015-01-01
+Maryland,fall_2016,886221,2016-01-01
+Maryland,fall_2017,893684,2017-01-01
+Maryland,fall_2018,896827,2018-01-01
+Maryland,white_percent_2000,0.5336538010598884,2000-01-01
+Maryland,black_percent_2000,0.37076279135206114,2000-01-01
+Maryland,latino_percent_2000,0.04844182338320124,2000-01-01
+Maryland,asian_pacific_islander_percent_2000,0.043616048398443,2000-01-01
+Maryland,american_indian_alaska_native_percent_2000,0.003525535806406228,2000-01-01
+Maryland,white_percent_2018,0.36518526,2018-01-01
+Maryland,black_percent_2018,0.33604027999999997,2018-01-01
+Maryland,latino_percent_2018,0.18122112999999998,2018-01-01
+Maryland,asian_percent_2018,0.066468784,2018-01-01
+Maryland,pacific_islander_percent_2018,0.0014540151000000002,2018-01-01
+Maryland,american_indian_alaska_native_percent_2018,0.0026526855,2018-01-01
+Maryland,two_or_more_races_percent_2018,0.046977845,2018-01-01
+Maryland,white_enrollment_2018,327508,2018-01-01
+Maryland,black_enrollment_2018,301370,2018-01-01
+Maryland,latino_enrollment_2018,162524,2018-01-01
+Maryland,asian_enrollment_2018,59611,2018-01-01
+Maryland,pacific_islander_enrollment_2018,1304,2018-01-01
+Maryland,american_indian_alaska_native_enrollment_2018,2379,2018-01-01
+Maryland,two_or_more_races_enrollment_2018,42131,2018-01-01
+Maryland,white_enrollment_2000,455164,2000-01-01
+Maryland,black_enrollment_2000,316231,2000-01-01
+Maryland,latino_enrollment_2000,41317,2000-01-01
+Maryland,asian_pacific_islander_enrollment_2000,37201,2000-01-01
+Maryland,american_indian_alaska_native_enrollment_2000,3007,2000-01-01
+Massachusetts,fall_1990,834314,1990-01-01
+Massachusetts,fall_2000,975150,2000-01-01
+Massachusetts,fall_2008,958910,2008-01-01
+Massachusetts,fall_2009,957053,2009-01-01
+Massachusetts,fall_2010,955563,2010-01-01
+Massachusetts,fall_2011,953369,2011-01-01
+Massachusetts,fall_2012,954773,2012-01-01
+Massachusetts,fall_2013,955739,2013-01-01
+Massachusetts,fall_2014,955844,2014-01-01
+Massachusetts,fall_2015,964026,2015-01-01
+Massachusetts,fall_2016,964514,2016-01-01
+Massachusetts,fall_2017,964791,2017-01-01
+Massachusetts,fall_2018,962297,2018-01-01
+Massachusetts,white_percent_2000,0.7609085781674614,2000-01-01
+Massachusetts,black_percent_2000,0.08534892067886991,2000-01-01
+Massachusetts,latino_percent_2000,0.10686253396913296,2000-01-01
+Massachusetts,asian_pacific_islander_percent_2000,0.04409988206942521,2000-01-01
+Massachusetts,american_indian_alaska_native_percent_2000,0.0027800851151104956,2000-01-01
+Massachusetts,white_percent_2018,0.59053598,2018-01-01
+Massachusetts,black_percent_2018,0.09145929000000001,2018-01-01
+Massachusetts,latino_percent_2018,0.20721564999999997,2018-01-01
+Massachusetts,asian_percent_2018,0.06990877000000001,2018-01-01
+Massachusetts,pacific_islander_percent_2018,8.500494e-4,2018-01-01
+Massachusetts,american_indian_alaska_native_percent_2018,0.0022622953,2018-01-01
+Massachusetts,two_or_more_races_percent_2018,0.037767966,2018-01-01
+Massachusetts,white_enrollment_2018,568271,2018-01-01
+Massachusetts,black_enrollment_2018,88011,2018-01-01
+Massachusetts,latino_enrollment_2018,199403,2018-01-01
+Massachusetts,asian_enrollment_2018,67273,2018-01-01
+Massachusetts,pacific_islander_enrollment_2018,818,2018-01-01
+Massachusetts,american_indian_alaska_native_enrollment_2018,2177,2018-01-01
+Massachusetts,two_or_more_races_enrollment_2018,36344,2018-01-01
+Massachusetts,white_enrollment_2000,742000,2000-01-01
+Massachusetts,black_enrollment_2000,83228,2000-01-01
+Massachusetts,latino_enrollment_2000,104207,2000-01-01
+Massachusetts,asian_pacific_islander_enrollment_2000,43004,2000-01-01
+Massachusetts,american_indian_alaska_native_enrollment_2000,2711,2000-01-01
+Michigan,fall_1990,1584431,1990-01-01
+Michigan,fall_2000,1720626,2000-01-01
+Michigan,fall_2008,1659921,2008-01-01
+Michigan,fall_2009,1649082,2009-01-01
+Michigan,fall_2010,1587067,2010-01-01
+Michigan,fall_2011,1573537,2011-01-01
+Michigan,fall_2012,1555370,2012-01-01
+Michigan,fall_2013,1548841,2013-01-01
+Michigan,fall_2014,1537922,2014-01-01
+Michigan,fall_2015,1536231,2015-01-01
+Michigan,fall_2016,1528666,2016-01-01
+Michigan,fall_2017,1516398,2017-01-01
+Michigan,fall_2018,1504194,2018-01-01
+Michigan,white_percent_2000,0.7382063272320656,2000-01-01
+Michigan,black_percent_2000,0.19838128681073053,2000-01-01
+Michigan,latino_percent_2000,0.03500993243156851,2000-01-01
+Michigan,asian_pacific_islander_percent_2000,0.01819919029469507,2000-01-01
+Michigan,american_indian_alaska_native_percent_2000,0.010203263230940366,2000-01-01
+Michigan,white_percent_2018,0.65752622,2018-01-01
+Michigan,black_percent_2018,0.17851886,2018-01-01
+Michigan,latino_percent_2018,0.08080939000000001,2018-01-01
+Michigan,asian_percent_2018,0.034240264,2018-01-01
+Michigan,pacific_islander_percent_2018,8.330042999999999e-4,2018-01-01
+Michigan,american_indian_alaska_native_percent_2018,0.0061787243000000006,2018-01-01
+Michigan,two_or_more_races_percent_2018,0.041893532000000004,2018-01-01
+Michigan,white_enrollment_2018,989047,2018-01-01
+Michigan,black_enrollment_2018,268527,2018-01-01
+Michigan,latino_enrollment_2018,121553,2018-01-01
+Michigan,asian_enrollment_2018,51504,2018-01-01
+Michigan,pacific_islander_enrollment_2018,1253,2018-01-01
+Michigan,american_indian_alaska_native_enrollment_2018,9294,2018-01-01
+Michigan,two_or_more_races_enrollment_2018,63016,2018-01-01
+Michigan,white_enrollment_2000,1270177,2000-01-01
+Michigan,black_enrollment_2000,341340,2000-01-01
+Michigan,latino_enrollment_2000,60239,2000-01-01
+Michigan,asian_pacific_islander_enrollment_2000,31314,2000-01-01
+Michigan,american_indian_alaska_native_enrollment_2000,17556,2000-01-01
+Minnesota,fall_1990,756374,1990-01-01
+Minnesota,fall_2000,854340,2000-01-01
+Minnesota,fall_2008,836048,2008-01-01
+Minnesota,fall_2009,837053,2009-01-01
+Minnesota,fall_2010,838037,2010-01-01
+Minnesota,fall_2011,839738,2011-01-01
+Minnesota,fall_2012,845404,2012-01-01
+Minnesota,fall_2013,850973,2013-01-01
+Minnesota,fall_2014,857235,2014-01-01
+Minnesota,fall_2015,864384,2015-01-01
+Minnesota,fall_2016,875021,2016-01-01
+Minnesota,fall_2017,884944,2017-01-01
+Minnesota,fall_2018,889304,2018-01-01
+Minnesota,white_percent_2000,0.8292916169206639,2000-01-01
+Minnesota,black_percent_2000,0.06620080998197439,2000-01-01
+Minnesota,latino_percent_2000,0.03363532083245546,2000-01-01
+Minnesota,asian_pacific_islander_percent_2000,0.05074443430016153,2000-01-01
+Minnesota,american_indian_alaska_native_percent_2000,0.02012781796474471,2000-01-01
+Minnesota,white_percent_2018,0.6570261700000001,2018-01-01
+Minnesota,black_percent_2018,0.11200219,2018-01-01
+Minnesota,latino_percent_2018,0.09533747699999999,2018-01-01
+Minnesota,asian_percent_2018,0.068580598,2018-01-01
+Minnesota,pacific_islander_percent_2018,8.669701e-4,2018-01-01
+Minnesota,american_indian_alaska_native_percent_2018,0.016686083,2018-01-01
+Minnesota,two_or_more_races_percent_2018,0.049500508,2018-01-01
+Minnesota,white_enrollment_2018,584296,2018-01-01
+Minnesota,black_enrollment_2018,99604,2018-01-01
+Minnesota,latino_enrollment_2018,84784,2018-01-01
+Minnesota,asian_enrollment_2018,60989,2018-01-01
+Minnesota,pacific_islander_enrollment_2018,771,2018-01-01
+Minnesota,american_indian_alaska_native_enrollment_2018,14839,2018-01-01
+Minnesota,two_or_more_races_enrollment_2018,44021,2018-01-01
+Minnesota,white_enrollment_2000,708497,2000-01-01
+Minnesota,black_enrollment_2000,56558,2000-01-01
+Minnesota,latino_enrollment_2000,28736,2000-01-01
+Minnesota,asian_pacific_islander_enrollment_2000,43353,2000-01-01
+Minnesota,american_indian_alaska_native_enrollment_2000,17196,2000-01-01
+Mississippi,fall_1990,502417,1990-01-01
+Mississippi,fall_2000,497871,2000-01-01
+Mississippi,fall_2008,491962,2008-01-01
+Mississippi,fall_2009,492481,2009-01-01
+Mississippi,fall_2010,490526,2010-01-01
+Mississippi,fall_2011,490619,2011-01-01
+Mississippi,fall_2012,493650,2012-01-01
+Mississippi,fall_2013,492586,2013-01-01
+Mississippi,fall_2014,490917,2014-01-01
+Mississippi,fall_2015,487200,2015-01-01
+Mississippi,fall_2016,483150,2016-01-01
+Mississippi,fall_2017,478321,2017-01-01
+Mississippi,fall_2018,471298,2018-01-01
+Mississippi,white_percent_2000,0.4732600879747725,2000-01-01
+Mississippi,black_percent_2000,0.5108622732841906,2000-01-01
+Mississippi,latino_percent_2000,0.00764456585052323,2000-01-01
+Mississippi,asian_pacific_islander_percent_2000,0.006760801012312451,2000-01-01
+Mississippi,american_indian_alaska_native_percent_2000,0.0014722718782011369,2000-01-01
+Mississippi,white_percent_2018,0.44017373,2018-01-01
+Mississippi,black_percent_2018,0.48113508000000005,2018-01-01
+Mississippi,latino_percent_2018,0.039834668999999996,2018-01-01
+Mississippi,asian_percent_2018,0.010965461000000001,2018-01-01
+Mississippi,pacific_islander_percent_2018,6.471488999999999e-4,2018-01-01
+Mississippi,american_indian_alaska_native_percent_2018,0.0023276143999999997,2018-01-01
+Mississippi,two_or_more_races_percent_2018,0.024916295,2018-01-01
+Mississippi,white_enrollment_2018,207453,2018-01-01
+Mississippi,black_enrollment_2018,226758,2018-01-01
+Mississippi,latino_enrollment_2018,18774,2018-01-01
+Mississippi,asian_enrollment_2018,5168,2018-01-01
+Mississippi,pacific_islander_enrollment_2018,305,2018-01-01
+Mississippi,american_indian_alaska_native_enrollment_2018,1097,2018-01-01
+Mississippi,two_or_more_races_enrollment_2018,11743,2018-01-01
+Mississippi,white_enrollment_2000,235622,2000-01-01
+Mississippi,black_enrollment_2000,254344,2000-01-01
+Mississippi,latino_enrollment_2000,3806,2000-01-01
+Mississippi,asian_pacific_islander_enrollment_2000,3366,2000-01-01
+Mississippi,american_indian_alaska_native_enrollment_2000,733,2000-01-01
+Missouri,fall_1990,816558,1990-01-01
+Missouri,fall_2000,912744,2000-01-01
+Missouri,fall_2008,917871,2008-01-01
+Missouri,fall_2009,917982,2009-01-01
+Missouri,fall_2010,918710,2010-01-01
+Missouri,fall_2011,916584,2011-01-01
+Missouri,fall_2012,917900,2012-01-01
+Missouri,fall_2013,918288,2013-01-01
+Missouri,fall_2014,917785,2014-01-01
+Missouri,fall_2015,919234,2015-01-01
+Missouri,fall_2016,915040,2016-01-01
+Missouri,fall_2017,915472,2017-01-01
+Missouri,fall_2018,913441,2018-01-01
+Missouri,white_percent_2000,0.7925376666403723,2000-01-01
+Missouri,black_percent_2000,0.17441801863392142,2000-01-01
+Missouri,latino_percent_2000,0.01826251391408763,2000-01-01
+Missouri,asian_pacific_islander_percent_2000,0.011631958139412585,2000-01-01
+Missouri,american_indian_alaska_native_percent_2000,0.0031498426722060074,2000-01-01
+Missouri,white_percent_2018,0.70601714,2018-01-01
+Missouri,black_percent_2018,0.15727233999999998,2018-01-01
+Missouri,latino_percent_2018,0.066774975,2018-01-01
+Missouri,asian_percent_2018,0.020648296,2018-01-01
+Missouri,pacific_islander_percent_2018,0.002941624,2018-01-01
+Missouri,american_indian_alaska_native_percent_2018,0.0037199993999999996,2018-01-01
+Missouri,two_or_more_races_percent_2018,0.042625632,2018-01-01
+Missouri,white_enrollment_2018,644905,2018-01-01
+Missouri,black_enrollment_2018,143659,2018-01-01
+Missouri,latino_enrollment_2018,60995,2018-01-01
+Missouri,asian_enrollment_2018,18861,2018-01-01
+Missouri,pacific_islander_enrollment_2018,2687,2018-01-01
+Missouri,american_indian_alaska_native_enrollment_2018,3398,2018-01-01
+Missouri,two_or_more_races_enrollment_2018,38936,2018-01-01
+Missouri,white_enrollment_2000,723384,2000-01-01
+Missouri,black_enrollment_2000,159199,2000-01-01
+Missouri,latino_enrollment_2000,16669,2000-01-01
+Missouri,asian_pacific_islander_enrollment_2000,10617,2000-01-01
+Missouri,american_indian_alaska_native_enrollment_2000,2875,2000-01-01
+Montana,fall_1990,152974,1990-01-01
+Montana,fall_2000,154875,2000-01-01
+Montana,fall_2008,141899,2008-01-01
+Montana,fall_2009,141807,2009-01-01
+Montana,fall_2010,141693,2010-01-01
+Montana,fall_2011,142349,2011-01-01
+Montana,fall_2012,142908,2012-01-01
+Montana,fall_2013,144129,2013-01-01
+Montana,fall_2014,144532,2014-01-01
+Montana,fall_2015,145319,2015-01-01
+Montana,fall_2016,146375,2016-01-01
+Montana,fall_2017,149474,2017-01-01
+Montana,fall_2018,148844,2018-01-01
+Montana,white_percent_2000,0.8624632768361582,2000-01-01
+Montana,black_percent_2000,0.005662631154156578,2000-01-01
+Montana,latino_percent_2000,0.017162227602905568,2000-01-01
+Montana,asian_pacific_islander_percent_2000,0.009510895883777239,2000-01-01
+Montana,american_indian_alaska_native_percent_2000,0.10520096852300241,2000-01-01
+Montana,white_percent_2018,0.78488216,2018-01-01
+Montana,black_percent_2018,0.008156190399999999,2018-01-01
+Montana,latino_percent_2018,0.047183628000000005,2018-01-01
+Montana,asian_percent_2018,0.007343258700000001,2018-01-01
+Montana,pacific_islander_percent_2018,0.0021633388,2018-01-01
+Montana,american_indian_alaska_native_percent_2018,0.11107602999999999,2018-01-01
+Montana,two_or_more_races_percent_2018,0.039195399,2018-01-01
+Montana,white_enrollment_2018,116825,2018-01-01
+Montana,black_enrollment_2018,1214,2018-01-01
+Montana,latino_enrollment_2018,7023,2018-01-01
+Montana,asian_enrollment_2018,1093,2018-01-01
+Montana,pacific_islander_enrollment_2018,322,2018-01-01
+Montana,american_indian_alaska_native_enrollment_2018,16533,2018-01-01
+Montana,two_or_more_races_enrollment_2018,5834,2018-01-01
+Montana,white_enrollment_2000,133574,2000-01-01
+Montana,black_enrollment_2000,877,2000-01-01
+Montana,latino_enrollment_2000,2658,2000-01-01
+Montana,asian_pacific_islander_enrollment_2000,1473,2000-01-01
+Montana,american_indian_alaska_native_enrollment_2000,16293,2000-01-01
+Nebraska,fall_1990,274081,1990-01-01
+Nebraska,fall_2000,286199,2000-01-01
+Nebraska,fall_2008,292590,2008-01-01
+Nebraska,fall_2009,295368,2009-01-01
+Nebraska,fall_2010,298500,2010-01-01
+Nebraska,fall_2011,301296,2011-01-01
+Nebraska,fall_2012,303505,2012-01-01
+Nebraska,fall_2013,307677,2013-01-01
+Nebraska,fall_2014,312635,2014-01-01
+Nebraska,fall_2015,316014,2015-01-01
+Nebraska,fall_2016,319194,2016-01-01
+Nebraska,fall_2017,323766,2017-01-01
+Nebraska,fall_2018,326392,2018-01-01
+Nebraska,white_percent_2000,0.8302614614306827,2000-01-01
+Nebraska,black_percent_2000,0.06674376919555973,2000-01-01
+Nebraska,latino_percent_2000,0.07254392922407137,2000-01-01
+Nebraska,asian_pacific_islander_percent_2000,0.015181744171013875,2000-01-01
+Nebraska,american_indian_alaska_native_percent_2000,0.015269095978672183,2000-01-01
+Nebraska,white_percent_2018,0.65978026,2018-01-01
+Nebraska,black_percent_2018,0.066417069,2018-01-01
+Nebraska,latino_percent_2018,0.19162234,2018-01-01
+Nebraska,asian_percent_2018,0.028300326,2018-01-01
+Nebraska,pacific_islander_percent_2018,0.0014675605,2018-01-01
+Nebraska,american_indian_alaska_native_percent_2018,0.013336724,2018-01-01
+Nebraska,two_or_more_races_percent_2018,0.039075713,2018-01-01
+Nebraska,white_enrollment_2018,215347,2018-01-01
+Nebraska,black_enrollment_2018,21678,2018-01-01
+Nebraska,latino_enrollment_2018,62544,2018-01-01
+Nebraska,asian_enrollment_2018,9237,2018-01-01
+Nebraska,pacific_islander_enrollment_2018,479,2018-01-01
+Nebraska,american_indian_alaska_native_enrollment_2018,4353,2018-01-01
+Nebraska,two_or_more_races_enrollment_2018,12754,2018-01-01
+Nebraska,white_enrollment_2000,237620,2000-01-01
+Nebraska,black_enrollment_2000,19102,2000-01-01
+Nebraska,latino_enrollment_2000,20762,2000-01-01
+Nebraska,asian_pacific_islander_enrollment_2000,4345,2000-01-01
+Nebraska,american_indian_alaska_native_enrollment_2000,4370,2000-01-01
+Nevada,fall_1990,201316,1990-01-01
+Nevada,fall_2000,340706,2000-01-01
+Nevada,fall_2008,433371,2008-01-01
+Nevada,fall_2009,428947,2009-01-01
+Nevada,fall_2010,437149,2010-01-01
+Nevada,fall_2011,439634,2011-01-01
+Nevada,fall_2012,445707,2012-01-01
+Nevada,fall_2013,451831,2013-01-01
+Nevada,fall_2014,459189,2014-01-01
+Nevada,fall_2015,467527,2015-01-01
+Nevada,fall_2016,473744,2016-01-01
+Nevada,fall_2017,485785,2017-01-01
+Nevada,fall_2018,492640,2018-01-01
+Nevada,white_percent_2000,0.5671018414703586,2000-01-01
+Nevada,black_percent_2000,0.10152741659964896,2000-01-01
+Nevada,latino_percent_2000,0.2573949387448416,2000-01-01
+Nevada,asian_pacific_islander_percent_2000,0.05659424841358826,2000-01-01
+Nevada,american_indian_alaska_native_percent_2000,0.017381554771562578,2000-01-01
+Nevada,white_percent_2018,0.31866475,2018-01-01
+Nevada,black_percent_2018,0.11291613,2018-01-01
+Nevada,latino_percent_2018,0.42453922,2018-01-01
+Nevada,asian_percent_2018,0.054749919,2018-01-01
+Nevada,pacific_islander_percent_2018,0.014434475,2018-01-01
+Nevada,american_indian_alaska_native_percent_2018,0.0085782722,2018-01-01
+Nevada,two_or_more_races_percent_2018,0.06611724599999999,2018-01-01
+Nevada,white_enrollment_2018,156987,2018-01-01
+Nevada,black_enrollment_2018,55627,2018-01-01
+Nevada,latino_enrollment_2018,209145,2018-01-01
+Nevada,asian_enrollment_2018,26972,2018-01-01
+Nevada,pacific_islander_enrollment_2018,7111,2018-01-01
+Nevada,american_indian_alaska_native_enrollment_2018,4226,2018-01-01
+Nevada,two_or_more_races_enrollment_2018,32572,2018-01-01
+Nevada,white_enrollment_2000,193215,2000-01-01
+Nevada,black_enrollment_2000,34591,2000-01-01
+Nevada,latino_enrollment_2000,87696,2000-01-01
+Nevada,asian_pacific_islander_enrollment_2000,19282,2000-01-01
+Nevada,american_indian_alaska_native_enrollment_2000,5922,2000-01-01
+New Hampshire,fall_1990,172785,1990-01-01
+New Hampshire,fall_2000,208461,2000-01-01
+New Hampshire,fall_2008,197934,2008-01-01
+New Hampshire,fall_2009,197140,2009-01-01
+New Hampshire,fall_2010,194711,2010-01-01
+New Hampshire,fall_2011,191900,2011-01-01
+New Hampshire,fall_2012,188974,2012-01-01
+New Hampshire,fall_2013,186310,2013-01-01
+New Hampshire,fall_2014,184670,2014-01-01
+New Hampshire,fall_2015,182425,2015-01-01
+New Hampshire,fall_2016,180888,2016-01-01
+New Hampshire,fall_2017,179433,2017-01-01
+New Hampshire,fall_2018,178515,2018-01-01
+New Hampshire,white_percent_2000,0.9552050503451484,2000-01-01
+New Hampshire,black_percent_2000,0.011225121245700636,2000-01-01
+New Hampshire,latino_percent_2000,0.018358350003118088,2000-01-01
+New Hampshire,asian_pacific_islander_percent_2000,0.012923280613639962,2000-01-01
+New Hampshire,american_indian_alaska_native_percent_2000,0.0022881977923928216,2000-01-01
+New Hampshire,white_percent_2018,0.84991737,2018-01-01
+New Hampshire,black_percent_2018,0.020799373,2018-01-01
+New Hampshire,latino_percent_2018,0.057642215,2018-01-01
+New Hampshire,asian_percent_2018,0.032820771,2018-01-01
+New Hampshire,pacific_islander_percent_2018,9.635045000000001e-4,2018-01-01
+New Hampshire,american_indian_alaska_native_percent_2018,0.0025039913000000002,2018-01-01
+New Hampshire,two_or_more_races_percent_2018,0.035352771,2018-01-01
+New Hampshire,white_enrollment_2018,151723,2018-01-01
+New Hampshire,black_enrollment_2018,3713,2018-01-01
+New Hampshire,latino_enrollment_2018,10290,2018-01-01
+New Hampshire,asian_enrollment_2018,5859,2018-01-01
+New Hampshire,pacific_islander_enrollment_2018,172,2018-01-01
+New Hampshire,american_indian_alaska_native_enrollment_2018,447,2018-01-01
+New Hampshire,two_or_more_races_enrollment_2018,6311,2018-01-01
+New Hampshire,white_enrollment_2000,199123,2000-01-01
+New Hampshire,black_enrollment_2000,2340,2000-01-01
+New Hampshire,latino_enrollment_2000,3827,2000-01-01
+New Hampshire,asian_pacific_islander_enrollment_2000,2694,2000-01-01
+New Hampshire,american_indian_alaska_native_enrollment_2000,477,2000-01-01
+New Jersey,fall_1990,1089646,1990-01-01
+New Jersey,fall_2000,1313405,2000-01-01
+New Jersey,fall_2008,1381420,2008-01-01
+New Jersey,fall_2009,1396029,2009-01-01
+New Jersey,fall_2010,1402548,2010-01-01
+New Jersey,fall_2011,1356431,2011-01-01
+New Jersey,fall_2012,1372203,2012-01-01
+New Jersey,fall_2013,1370295,2013-01-01
+New Jersey,fall_2014,1400579,2014-01-01
+New Jersey,fall_2015,1408845,2015-01-01
+New Jersey,fall_2016,1410421,2016-01-01
+New Jersey,fall_2017,1408102,2017-01-01
+New Jersey,fall_2018,1400069,2018-01-01
+New Jersey,white_percent_2000,0.60323890955189,2000-01-01
+New Jersey,black_percent_2000,0.17868288913168442,2000-01-01
+New Jersey,latino_percent_2000,0.15330533993703388,2000-01-01
+New Jersey,asian_pacific_islander_percent_2000,0.06277576223632467,2000-01-01
+New Jersey,american_indian_alaska_native_percent_2000,0.001997099143067066,2000-01-01
+New Jersey,white_percent_2018,0.42749536,2018-01-01
+New Jersey,black_percent_2018,0.15419169,2018-01-01
+New Jersey,latino_percent_2018,0.29219702999999997,2018-01-01
+New Jersey,asian_percent_2018,0.10152856999999998,2018-01-01
+New Jersey,pacific_islander_percent_2018,0.0020013299,2018-01-01
+New Jersey,american_indian_alaska_native_percent_2018,0.0013770750000000002,2018-01-01
+New Jersey,two_or_more_races_percent_2018,0.021208955,2018-01-01
+New Jersey,white_enrollment_2018,598523,2018-01-01
+New Jersey,black_enrollment_2018,215879,2018-01-01
+New Jersey,latino_enrollment_2018,409096,2018-01-01
+New Jersey,asian_enrollment_2018,142147,2018-01-01
+New Jersey,pacific_islander_enrollment_2018,2802,2018-01-01
+New Jersey,american_indian_alaska_native_enrollment_2018,1928,2018-01-01
+New Jersey,two_or_more_races_enrollment_2018,29694,2018-01-01
+New Jersey,white_enrollment_2000,792297,2000-01-01
+New Jersey,black_enrollment_2000,234683,2000-01-01
+New Jersey,latino_enrollment_2000,201352,2000-01-01
+New Jersey,asian_pacific_islander_enrollment_2000,82450,2000-01-01
+New Jersey,american_indian_alaska_native_enrollment_2000,2623,2000-01-01
+New Mexico,fall_1990,301881,1990-01-01
+New Mexico,fall_2000,320306,2000-01-01
+New Mexico,fall_2008,330245,2008-01-01
+New Mexico,fall_2009,334419,2009-01-01
+New Mexico,fall_2010,338122,2010-01-01
+New Mexico,fall_2011,337225,2011-01-01
+New Mexico,fall_2012,338220,2012-01-01
+New Mexico,fall_2013,339244,2013-01-01
+New Mexico,fall_2014,340365,2014-01-01
+New Mexico,fall_2015,335694,2015-01-01
+New Mexico,fall_2016,336263,2016-01-01
+New Mexico,fall_2017,334345,2017-01-01
+New Mexico,fall_2018,333537,2018-01-01
+New Mexico,white_percent_2000,0.3525378856468502,2000-01-01
+New Mexico,black_percent_2000,0.02379599507970503,2000-01-01
+New Mexico,latino_percent_2000,0.5017327180883281,2000-01-01
+New Mexico,asian_pacific_islander_percent_2000,0.010805292439105106,2000-01-01
+New Mexico,american_indian_alaska_native_percent_2000,0.11112810874601163,2000-01-01
+New Mexico,white_percent_2018,0.22965068,2018-01-01
+New Mexico,black_percent_2018,0.018810507,2018-01-01
+New Mexico,latino_percent_2018,0.61884589,2018-01-01
+New Mexico,asian_percent_2018,0.01119516,2018-01-01
+New Mexico,pacific_islander_percent_2018,0.0013221921,2018-01-01
+New Mexico,american_indian_alaska_native_percent_2018,0.09939526900000001,2018-01-01
+New Mexico,two_or_more_races_percent_2018,0.020780303,2018-01-01
+New Mexico,white_enrollment_2018,76597,2018-01-01
+New Mexico,black_enrollment_2018,6274,2018-01-01
+New Mexico,latino_enrollment_2018,206408,2018-01-01
+New Mexico,asian_enrollment_2018,3734,2018-01-01
+New Mexico,pacific_islander_enrollment_2018,441,2018-01-01
+New Mexico,american_indian_alaska_native_enrollment_2018,33152,2018-01-01
+New Mexico,two_or_more_races_enrollment_2018,6931,2018-01-01
+New Mexico,white_enrollment_2000,112920,2000-01-01
+New Mexico,black_enrollment_2000,7622,2000-01-01
+New Mexico,latino_enrollment_2000,160708,2000-01-01
+New Mexico,asian_pacific_islander_enrollment_2000,3461,2000-01-01
+New Mexico,american_indian_alaska_native_enrollment_2000,35595,2000-01-01
+New York,fall_1990,2598337,1990-01-01
+New York,fall_2000,2882188,2000-01-01
+New York,fall_2008,2740592,2008-01-01
+New York,fall_2009,2766052,2009-01-01
+New York,fall_2010,2734955,2010-01-01
+New York,fall_2011,2704718,2011-01-01
+New York,fall_2012,2710703,2012-01-01
+New York,fall_2013,2732770,2013-01-01
+New York,fall_2014,2741185,2014-01-01
+New York,fall_2015,2711626,2015-01-01
+New York,fall_2016,2729776,2016-01-01
+New York,fall_2017,2724663,2017-01-01
+New York,fall_2018,2700833,2018-01-01
+New York,white_percent_2000,0.5491675074630802,2000-01-01
+New York,black_percent_2000,0.20187961368238297,2000-01-01
+New York,latino_percent_2000,0.18515273812811656,2000-01-01
+New York,asian_pacific_islander_percent_2000,0.059799360763420004,2000-01-01
+New York,american_indian_alaska_native_percent_2000,0.004000779963000332,2000-01-01
+New York,white_percent_2018,0.42629626000000004,2018-01-01
+New York,black_percent_2018,0.16934923000000002,2018-01-01
+New York,latino_percent_2018,0.27402027,2018-01-01
+New York,asian_percent_2018,0.094672644,2018-01-01
+New York,pacific_islander_percent_2018,0.0024888618,2018-01-01
+New York,american_indian_alaska_native_percent_2018,0.007230732100000001,2018-01-01
+New York,two_or_more_races_percent_2018,0.025941996000000002,2018-01-01
+New York,white_enrollment_2018,1151355,2018-01-01
+New York,black_enrollment_2018,457384,2018-01-01
+New York,latino_enrollment_2018,740083,2018-01-01
+New York,asian_enrollment_2018,255695,2018-01-01
+New York,pacific_islander_enrollment_2018,6722,2018-01-01
+New York,american_indian_alaska_native_enrollment_2018,19529,2018-01-01
+New York,two_or_more_races_enrollment_2018,70065,2018-01-01
+New York,white_enrollment_2000,1582804,2000-01-01
+New York,black_enrollment_2000,581855,2000-01-01
+New York,latino_enrollment_2000,533645,2000-01-01
+New York,asian_pacific_islander_enrollment_2000,172353,2000-01-01
+New York,american_indian_alaska_native_enrollment_2000,11531,2000-01-01
+North Carolina,fall_1990,1086871,1990-01-01
+North Carolina,fall_2000,1293638,2000-01-01
+North Carolina,fall_2008,1488645,2008-01-01
+North Carolina,fall_2009,1483397,2009-01-01
+North Carolina,fall_2010,1490605,2010-01-01
+North Carolina,fall_2011,1507864,2011-01-01
+North Carolina,fall_2012,1518465,2012-01-01
+North Carolina,fall_2013,1530857,2013-01-01
+North Carolina,fall_2014,1548895,2014-01-01
+North Carolina,fall_2015,1544934,2015-01-01
+North Carolina,fall_2016,1550062,2016-01-01
+North Carolina,fall_2017,1553513,2017-01-01
+North Carolina,fall_2018,1552497,2018-01-01
+North Carolina,white_percent_2000,0.6096435015050579,2000-01-01
+North Carolina,black_percent_2000,0.3129592668118902,2000-01-01
+North Carolina,latino_percent_2000,0.044198608884401976,2000-01-01
+North Carolina,asian_pacific_islander_percent_2000,0.018515999066199353,2000-01-01
+North Carolina,american_indian_alaska_native_percent_2000,0.014682623732450654,2000-01-01
+North Carolina,white_percent_2018,0.47608466,2018-01-01
+North Carolina,black_percent_2018,0.25132738,2018-01-01
+North Carolina,latino_percent_2018,0.17999197,2018-01-01
+North Carolina,asian_percent_2018,0.034648698000000006,2018-01-01
+North Carolina,pacific_islander_percent_2018,0.0013977483,2018-01-01
+North Carolina,american_indian_alaska_native_percent_2018,0.011661858,2018-01-01
+North Carolina,two_or_more_races_percent_2018,0.044887686999999996,2018-01-01
+North Carolina,white_enrollment_2018,739120,2018-01-01
+North Carolina,black_enrollment_2018,390185,2018-01-01
+North Carolina,latino_enrollment_2018,279437,2018-01-01
+North Carolina,asian_enrollment_2018,53792,2018-01-01
+North Carolina,pacific_islander_enrollment_2018,2170,2018-01-01
+North Carolina,american_indian_alaska_native_enrollment_2018,18105,2018-01-01
+North Carolina,two_or_more_races_enrollment_2018,69688,2018-01-01
+North Carolina,white_enrollment_2000,788658,2000-01-01
+North Carolina,black_enrollment_2000,404856,2000-01-01
+North Carolina,latino_enrollment_2000,57177,2000-01-01
+North Carolina,asian_pacific_islander_enrollment_2000,23953,2000-01-01
+North Carolina,american_indian_alaska_native_enrollment_2000,18994,2000-01-01
+North Dakota,fall_1990,117825,1990-01-01
+North Dakota,fall_2000,109201,2000-01-01
+North Dakota,fall_2008,94728,2008-01-01
+North Dakota,fall_2009,95073,2009-01-01
+North Dakota,fall_2010,96323,2010-01-01
+North Dakota,fall_2011,97646,2011-01-01
+North Dakota,fall_2012,101111,2012-01-01
+North Dakota,fall_2013,103947,2013-01-01
+North Dakota,fall_2014,106586,2014-01-01
+North Dakota,fall_2015,108644,2015-01-01
+North Dakota,fall_2016,109706,2016-01-01
+North Dakota,fall_2017,111920,2017-01-01
+North Dakota,fall_2018,113845,2018-01-01
+North Dakota,white_percent_2000,0.893874598217965,2000-01-01
+North Dakota,black_percent_2000,0.009835074770377561,2000-01-01
+North Dakota,latino_percent_2000,0.012481570681587164,2000-01-01
+North Dakota,asian_pacific_islander_percent_2000,0.007875385756540692,2000-01-01
+North Dakota,american_indian_alaska_native_percent_2000,0.07593337057352954,2000-01-01
+North Dakota,white_percent_2018,0.762528,2018-01-01
+North Dakota,black_percent_2018,0.050050507,2018-01-01
+North Dakota,latino_percent_2018,0.05375730199999999,2018-01-01
+North Dakota,asian_percent_2018,0.015793402999999998,2018-01-01
+North Dakota,pacific_islander_percent_2018,0.0024682683,2018-01-01
+North Dakota,american_indian_alaska_native_percent_2018,0.084035311,2018-01-01
+North Dakota,two_or_more_races_percent_2018,0.03136721,2018-01-01
+North Dakota,white_enrollment_2018,86810,2018-01-01
+North Dakota,black_enrollment_2018,5698,2018-01-01
+North Dakota,latino_enrollment_2018,6120,2018-01-01
+North Dakota,asian_enrollment_2018,1798,2018-01-01
+North Dakota,pacific_islander_enrollment_2018,281,2018-01-01
+North Dakota,american_indian_alaska_native_enrollment_2018,9567,2018-01-01
+North Dakota,two_or_more_races_enrollment_2018,3571,2018-01-01
+North Dakota,white_enrollment_2000,97612,2000-01-01
+North Dakota,black_enrollment_2000,1074,2000-01-01
+North Dakota,latino_enrollment_2000,1363,2000-01-01
+North Dakota,asian_pacific_islander_enrollment_2000,860,2000-01-01
+North Dakota,american_indian_alaska_native_enrollment_2000,8292,2000-01-01
+Ohio,fall_1990,1771089,1990-01-01
+Ohio,fall_2000,1835049,2000-01-01
+Ohio,fall_2008,1817163,2008-01-01
+Ohio,fall_2009,1764297,2009-01-01
+Ohio,fall_2010,1754191,2010-01-01
+Ohio,fall_2011,1740030,2011-01-01
+Ohio,fall_2012,1729916,2012-01-01
+Ohio,fall_2013,1724111,2013-01-01
+Ohio,fall_2014,1724810,2014-01-01
+Ohio,fall_2015,1716585,2015-01-01
+Ohio,fall_2016,1710143,2016-01-01
+Ohio,fall_2017,1704399,2017-01-01
+Ohio,fall_2018,1695762,2018-01-01
+Ohio,white_percent_2000,0.8071239514585169,2000-01-01
+Ohio,black_percent_2000,0.1634147099069289,2000-01-01
+Ohio,latino_percent_2000,0.016919984153011717,2000-01-01
+Ohio,asian_pacific_islander_percent_2000,0.011292341512406481,2000-01-01
+Ohio,american_indian_alaska_native_percent_2000,0.001249012969135974,2000-01-01
+Ohio,white_percent_2018,0.69262373,2018-01-01
+Ohio,black_percent_2018,0.16662952,2018-01-01
+Ohio,latino_percent_2018,0.060154667999999994,2018-01-01
+Ohio,asian_percent_2018,0.025209316,2018-01-01
+Ohio,pacific_islander_percent_2018,8.733536999999999e-4,2018-01-01
+Ohio,american_indian_alaska_native_percent_2018,0.001269046,2018-01-01
+Ohio,two_or_more_races_percent_2018,0.053240372,2018-01-01
+Ohio,white_enrollment_2018,1174525,2018-01-01
+Ohio,black_enrollment_2018,282564,2018-01-01
+Ohio,latino_enrollment_2018,102008,2018-01-01
+Ohio,asian_enrollment_2018,42749,2018-01-01
+Ohio,pacific_islander_enrollment_2018,1481,2018-01-01
+Ohio,american_indian_alaska_native_enrollment_2018,2152,2018-01-01
+Ohio,two_or_more_races_enrollment_2018,90283,2018-01-01
+Ohio,white_enrollment_2000,1481112,2000-01-01
+Ohio,black_enrollment_2000,299874,2000-01-01
+Ohio,latino_enrollment_2000,31049,2000-01-01
+Ohio,asian_pacific_islander_enrollment_2000,20722,2000-01-01
+Ohio,american_indian_alaska_native_enrollment_2000,2292,2000-01-01
+Oklahoma,fall_1990,579087,1990-01-01
+Oklahoma,fall_2000,623110,2000-01-01
+Oklahoma,fall_2008,645108,2008-01-01
+Oklahoma,fall_2009,654802,2009-01-01
+Oklahoma,fall_2010,659911,2010-01-01
+Oklahoma,fall_2011,666120,2011-01-01
+Oklahoma,fall_2012,673483,2012-01-01
+Oklahoma,fall_2013,681848,2013-01-01
+Oklahoma,fall_2014,688511,2014-01-01
+Oklahoma,fall_2015,692878,2015-01-01
+Oklahoma,fall_2016,693903,2016-01-01
+Oklahoma,fall_2017,695092,2017-01-01
+Oklahoma,fall_2018,698891,2018-01-01
+Oklahoma,white_percent_2000,0.6492208778104653,2000-01-01
+Oklahoma,black_percent_2000,0.10782203690418297,2000-01-01
+Oklahoma,latino_percent_2000,0.059548399625726035,2000-01-01
+Oklahoma,asian_pacific_islander_percent_2000,0.014152434786935078,2000-01-01
+Oklahoma,american_indian_alaska_native_percent_2000,0.16925625087269064,2000-01-01
+Oklahoma,white_percent_2018,0.48473939,2018-01-01
+Oklahoma,black_percent_2018,0.084828679,2018-01-01
+Oklahoma,latino_percent_2018,0.17653110000000002,2018-01-01
+Oklahoma,asian_percent_2018,0.020489603999999998,2018-01-01
+Oklahoma,pacific_islander_percent_2018,0.0037616739,2018-01-01
+Oklahoma,american_indian_alaska_native_percent_2018,0.131557,2018-01-01
+Oklahoma,two_or_more_races_percent_2018,0.09809254900000001,2018-01-01
+Oklahoma,white_enrollment_2018,338780,2018-01-01
+Oklahoma,black_enrollment_2018,59286,2018-01-01
+Oklahoma,latino_enrollment_2018,123376,2018-01-01
+Oklahoma,asian_enrollment_2018,14320,2018-01-01
+Oklahoma,pacific_islander_enrollment_2018,2629,2018-01-01
+Oklahoma,american_indian_alaska_native_enrollment_2018,91944,2018-01-01
+Oklahoma,two_or_more_races_enrollment_2018,68556,2018-01-01
+Oklahoma,white_enrollment_2000,404536,2000-01-01
+Oklahoma,black_enrollment_2000,67185,2000-01-01
+Oklahoma,latino_enrollment_2000,37105,2000-01-01
+Oklahoma,asian_pacific_islander_enrollment_2000,8819,2000-01-01
+Oklahoma,american_indian_alaska_native_enrollment_2000,105465,2000-01-01
+Oregon,fall_1990,472394,1990-01-01
+Oregon,fall_2000,546231,2000-01-01
+Oregon,fall_2008,575393,2008-01-01
+Oregon,fall_2009,582839,2009-01-01
+Oregon,fall_2010,570720,2010-01-01
+Oregon,fall_2011,568208,2011-01-01
+Oregon,fall_2012,587564,2012-01-01
+Oregon,fall_2013,593000,2013-01-01
+Oregon,fall_2014,601318,2014-01-01
+Oregon,fall_2015,608825,2015-01-01
+Oregon,fall_2016,606277,2016-01-01
+Oregon,fall_2017,608014,2017-01-01
+Oregon,fall_2018,609507,2018-01-01
+Oregon,white_percent_2000,0.804350012478628,2000-01-01
+Oregon,black_percent_2000,0.029036091172208792,2000-01-01
+Oregon,latino_percent_2000,0.10514268473025674,2000-01-01
+Oregon,asian_pacific_islander_percent_2000,0.04019421960150339,2000-01-01
+Oregon,american_indian_alaska_native_percent_2000,0.02127699201740303,2000-01-01
+Oregon,white_percent_2018,0.61729726,2018-01-01
+Oregon,black_percent_2018,0.023097356000000003,2018-01-01
+Oregon,latino_percent_2018,0.23591854,2018-01-01
+Oregon,asian_percent_2018,0.039779691,2018-01-01
+Oregon,pacific_islander_percent_2018,0.007507707,2018-01-01
+Oregon,american_indian_alaska_native_percent_2018,0.012544565,2018-01-01
+Oregon,two_or_more_races_percent_2018,0.063854886,2018-01-01
+Oregon,white_enrollment_2018,376247,2018-01-01
+Oregon,black_enrollment_2018,14078,2018-01-01
+Oregon,latino_enrollment_2018,143794,2018-01-01
+Oregon,asian_enrollment_2018,24246,2018-01-01
+Oregon,pacific_islander_enrollment_2018,4576,2018-01-01
+Oregon,american_indian_alaska_native_enrollment_2018,7646,2018-01-01
+Oregon,two_or_more_races_enrollment_2018,38920,2018-01-01
+Oregon,white_enrollment_2000,439361,2000-01-01
+Oregon,black_enrollment_2000,15860,2000-01-01
+Oregon,latino_enrollment_2000,57432,2000-01-01
+Oregon,asian_pacific_islander_enrollment_2000,21955,2000-01-01
+Oregon,american_indian_alaska_native_enrollment_2000,11622,2000-01-01
+Pennsylvania,fall_1990,1667834,1990-01-01
+Pennsylvania,fall_2000,1814311,2000-01-01
+Pennsylvania,fall_2008,1775029,2008-01-01
+Pennsylvania,fall_2009,1785993,2009-01-01
+Pennsylvania,fall_2010,1793284,2010-01-01
+Pennsylvania,fall_2011,1771395,2011-01-01
+Pennsylvania,fall_2012,1763677,2012-01-01
+Pennsylvania,fall_2013,1755236,2013-01-01
+Pennsylvania,fall_2014,1743160,2014-01-01
+Pennsylvania,fall_2015,1717414,2015-01-01
+Pennsylvania,fall_2016,1727497,2016-01-01
+Pennsylvania,fall_2017,1726809,2017-01-01
+Pennsylvania,fall_2018,1730757,2018-01-01
+Pennsylvania,white_percent_2000,0.7823399626635124,2000-01-01
+Pennsylvania,black_percent_2000,0.15140568513336466,2000-01-01
+Pennsylvania,latino_percent_2000,0.04499834923560514,2000-01-01
+Pennsylvania,asian_pacific_islander_percent_2000,0.02002137450525296,2000-01-01
+Pennsylvania,american_indian_alaska_native_percent_2000,0.0012346284622647384,2000-01-01
+Pennsylvania,white_percent_2018,0.64674013,2018-01-01
+Pennsylvania,black_percent_2018,0.14782664,2018-01-01
+Pennsylvania,latino_percent_2018,0.12089219,2018-01-01
+Pennsylvania,asian_percent_2018,0.040360952,2018-01-01
+Pennsylvania,pacific_islander_percent_2018,8.568505e-4,2018-01-01
+Pennsylvania,american_indian_alaska_native_percent_2018,0.0015657888,2018-01-01
+Pennsylvania,two_or_more_races_percent_2018,0.041757451,2018-01-01
+Pennsylvania,white_enrollment_2018,1119350,2018-01-01
+Pennsylvania,black_enrollment_2018,255852,2018-01-01
+Pennsylvania,latino_enrollment_2018,209235,2018-01-01
+Pennsylvania,asian_enrollment_2018,69855,2018-01-01
+Pennsylvania,pacific_islander_enrollment_2018,1483,2018-01-01
+Pennsylvania,american_indian_alaska_native_enrollment_2018,2710,2018-01-01
+Pennsylvania,two_or_more_races_enrollment_2018,72272,2018-01-01
+Pennsylvania,white_enrollment_2000,1419408,2000-01-01
+Pennsylvania,black_enrollment_2000,274697,2000-01-01
+Pennsylvania,latino_enrollment_2000,81641,2000-01-01
+Pennsylvania,asian_pacific_islander_enrollment_2000,36325,2000-01-01
+Pennsylvania,american_indian_alaska_native_enrollment_2000,2240,2000-01-01
+Rhode Island,fall_1990,138813,1990-01-01
+Rhode Island,fall_2000,157347,2000-01-01
+Rhode Island,fall_2008,145342,2008-01-01
+Rhode Island,fall_2009,145118,2009-01-01
+Rhode Island,fall_2010,143793,2010-01-01
+Rhode Island,fall_2011,142854,2011-01-01
+Rhode Island,fall_2012,142481,2012-01-01
+Rhode Island,fall_2013,142008,2013-01-01
+Rhode Island,fall_2014,141959,2014-01-01
+Rhode Island,fall_2015,142014,2015-01-01
+Rhode Island,fall_2016,142150,2016-01-01
+Rhode Island,fall_2017,142949,2017-01-01
+Rhode Island,fall_2018,143436,2018-01-01
+Rhode Island,white_percent_2000,0.7432553528189288,2000-01-01
+Rhode Island,black_percent_2000,0.07890204452579332,2000-01-01
+Rhode Island,latino_percent_2000,0.1402568844655443,2000-01-01
+Rhode Island,asian_pacific_islander_percent_2000,0.032558612493406296,2000-01-01
+Rhode Island,american_indian_alaska_native_percent_2000,0.0050271056963272255,2000-01-01
+Rhode Island,white_percent_2018,0.56573664,2018-01-01
+Rhode Island,black_percent_2018,0.08691681300000001,2018-01-01
+Rhode Island,latino_percent_2018,0.26148944,2018-01-01
+Rhode Island,asian_percent_2018,0.032941521,2018-01-01
+Rhode Island,pacific_islander_percent_2018,0.0015895591,2018-01-01
+Rhode Island,american_indian_alaska_native_percent_2018,0.0076340668,2018-01-01
+Rhode Island,two_or_more_races_percent_2018,0.043691959999999995,2018-01-01
+Rhode Island,white_enrollment_2018,81147,2018-01-01
+Rhode Island,black_enrollment_2018,12467,2018-01-01
+Rhode Island,latino_enrollment_2018,37507,2018-01-01
+Rhode Island,asian_enrollment_2018,4725,2018-01-01
+Rhode Island,pacific_islander_enrollment_2018,228,2018-01-01
+Rhode Island,american_indian_alaska_native_enrollment_2018,1095,2018-01-01
+Rhode Island,two_or_more_races_enrollment_2018,6267,2018-01-01
+Rhode Island,white_enrollment_2000,116949,2000-01-01
+Rhode Island,black_enrollment_2000,12415,2000-01-01
+Rhode Island,latino_enrollment_2000,22069,2000-01-01
+Rhode Island,asian_pacific_islander_enrollment_2000,5123,2000-01-01
+Rhode Island,american_indian_alaska_native_enrollment_2000,791,2000-01-01
+South Carolina,fall_1990,622112,1990-01-01
+South Carolina,fall_2000,677411,2000-01-01
+South Carolina,fall_2008,718113,2008-01-01
+South Carolina,fall_2009,723143,2009-01-01
+South Carolina,fall_2010,725838,2010-01-01
+South Carolina,fall_2011,727186,2011-01-01
+South Carolina,fall_2012,735998,2012-01-01
+South Carolina,fall_2013,745657,2013-01-01
+South Carolina,fall_2014,756523,2014-01-01
+South Carolina,fall_2015,763533,2015-01-01
+South Carolina,fall_2016,771250,2016-01-01
+South Carolina,fall_2017,777507,2017-01-01
+South Carolina,fall_2018,780882,2018-01-01
+South Carolina,white_percent_2000,0.5485127290550795,2000-01-01
+South Carolina,black_percent_2000,0.4205962075624347,2000-01-01
+South Carolina,latino_percent_2000,0.018907563025210083,2000-01-01
+South Carolina,asian_pacific_islander_percent_2000,0.009590343516183705,2000-01-01
+South Carolina,american_indian_alaska_native_percent_2000,0.0023931568410920237,2000-01-01
+South Carolina,white_percent_2018,0.5033410899999999,2018-01-01
+South Carolina,black_percent_2018,0.33184655,2018-01-01
+South Carolina,latino_percent_2018,0.10036215,2018-01-01
+South Carolina,asian_percent_2018,0.016202192,2018-01-01
+South Carolina,pacific_islander_percent_2018,0.0013036540999999998,2018-01-01
+South Carolina,american_indian_alaska_native_percent_2018,0.0032399261,2018-01-01
+South Carolina,two_or_more_races_percent_2018,0.043704427,2018-01-01
+South Carolina,white_enrollment_2018,393050,2018-01-01
+South Carolina,black_enrollment_2018,259133,2018-01-01
+South Carolina,latino_enrollment_2018,78371,2018-01-01
+South Carolina,asian_enrollment_2018,12652,2018-01-01
+South Carolina,pacific_islander_enrollment_2018,1018,2018-01-01
+South Carolina,american_indian_alaska_native_enrollment_2018,2530,2018-01-01
+South Carolina,two_or_more_races_enrollment_2018,34128,2018-01-01
+South Carolina,white_enrollment_2000,371569,2000-01-01
+South Carolina,black_enrollment_2000,284916,2000-01-01
+South Carolina,latino_enrollment_2000,12808,2000-01-01
+South Carolina,asian_pacific_islander_enrollment_2000,6497,2000-01-01
+South Carolina,american_indian_alaska_native_enrollment_2000,1621,2000-01-01
+South Dakota,fall_1990,129164,1990-01-01
+South Dakota,fall_2000,128603,2000-01-01
+South Dakota,fall_2008,126429,2008-01-01
+South Dakota,fall_2009,123713,2009-01-01
+South Dakota,fall_2010,126128,2010-01-01
+South Dakota,fall_2011,128016,2011-01-01
+South Dakota,fall_2012,130471,2012-01-01
+South Dakota,fall_2013,130890,2013-01-01
+South Dakota,fall_2014,133040,2014-01-01
+South Dakota,fall_2015,134253,2015-01-01
+South Dakota,fall_2016,136302,2016-01-01
+South Dakota,fall_2017,137823,2017-01-01
+South Dakota,fall_2018,138975,2018-01-01
+South Dakota,white_percent_2000,0.8651042355155012,2000-01-01
+South Dakota,black_percent_2000,0.011858199264402852,2000-01-01
+South Dakota,latino_percent_2000,0.012324751366608867,2000-01-01
+South Dakota,asian_pacific_islander_percent_2000,0.009331042044120276,2000-01-01
+South Dakota,american_indian_alaska_native_percent_2000,0.10138177180936679,2000-01-01
+South Dakota,white_percent_2018,0.7302824200000001,2018-01-01
+South Dakota,black_percent_2018,0.032495053,2018-01-01
+South Dakota,latino_percent_2018,0.064637525,2018-01-01
+South Dakota,asian_percent_2018,0.017413204,2018-01-01
+South Dakota,pacific_islander_percent_2018,0.0010577441999999999,2018-01-01
+South Dakota,american_indian_alaska_native_percent_2018,0.10794028000000001,2018-01-01
+South Dakota,two_or_more_races_percent_2018,0.046173772,2018-01-01
+South Dakota,white_enrollment_2018,101491,2018-01-01
+South Dakota,black_enrollment_2018,4516,2018-01-01
+South Dakota,latino_enrollment_2018,8983,2018-01-01
+South Dakota,asian_enrollment_2018,2420,2018-01-01
+South Dakota,pacific_islander_enrollment_2018,147,2018-01-01
+South Dakota,american_indian_alaska_native_enrollment_2018,15001,2018-01-01
+South Dakota,two_or_more_races_enrollment_2018,6417,2018-01-01
+South Dakota,white_enrollment_2000,111255,2000-01-01
+South Dakota,black_enrollment_2000,1525,2000-01-01
+South Dakota,latino_enrollment_2000,1585,2000-01-01
+South Dakota,asian_pacific_islander_enrollment_2000,1200,2000-01-01
+South Dakota,american_indian_alaska_native_enrollment_2000,13038,2000-01-01
+Tennessee,fall_1990,824595,1990-01-01
+Tennessee,fall_2000,909161,2000-01-01
+Tennessee,fall_2008,971950,2008-01-01
+Tennessee,fall_2009,972549,2009-01-01
+Tennessee,fall_2010,987422,2010-01-01
+Tennessee,fall_2011,999693,2011-01-01
+Tennessee,fall_2012,993496,2012-01-01
+Tennessee,fall_2013,993556,2013-01-01
+Tennessee,fall_2014,995475,2014-01-01
+Tennessee,fall_2015,1001235,2015-01-01
+Tennessee,fall_2016,1001562,2016-01-01
+Tennessee,fall_2017,1001967,2017-01-01
+Tennessee,fall_2018,1007624,2018-01-01
+Tennessee,white_percent_2000,0.7243939042826717,2000-01-01
+Tennessee,black_percent_2000,0.24505136778450912,2000-01-01
+Tennessee,latino_percent_2000,0.017618432813586254,2000-01-01
+Tennessee,asian_pacific_islander_percent_2000,0.011341741980335683,2000-01-01
+Tennessee,american_indian_alaska_native_percent_2000,0.0015945531388971651,2000-01-01
+Tennessee,white_percent_2018,0.6187377399999999,2018-01-01
+Tennessee,black_percent_2018,0.21878498000000002,2018-01-01
+Tennessee,latino_percent_2018,0.10840949,2018-01-01
+Tennessee,asian_percent_2018,0.019918144,2018-01-01
+Tennessee,pacific_islander_percent_2018,0.0010301462,2018-01-01
+Tennessee,american_indian_alaska_native_percent_2018,0.0016335458,2018-01-01
+Tennessee,two_or_more_races_percent_2018,0.031485951,2018-01-01
+Tennessee,white_enrollment_2018,623455,2018-01-01
+Tennessee,black_enrollment_2018,220453,2018-01-01
+Tennessee,latino_enrollment_2018,109236,2018-01-01
+Tennessee,asian_enrollment_2018,20070,2018-01-01
+Tennessee,pacific_islander_enrollment_2018,1038,2018-01-01
+Tennessee,american_indian_alaska_native_enrollment_2018,1646,2018-01-01
+Tennessee,two_or_more_races_enrollment_2018,31726,2018-01-01
+Tennessee,white_enrollment_2000,658591,2000-01-01
+Tennessee,black_enrollment_2000,222791,2000-01-01
+Tennessee,latino_enrollment_2000,16018,2000-01-01
+Tennessee,asian_pacific_islander_enrollment_2000,10311,2000-01-01
+Tennessee,american_indian_alaska_native_enrollment_2000,1450,2000-01-01
+Texas,fall_1990,3382887,1990-01-01
+Texas,fall_2000,4059619,2000-01-01
+Texas,fall_2008,4752148,2008-01-01
+Texas,fall_2009,4850210,2009-01-01
+Texas,fall_2010,4935715,2010-01-01
+Texas,fall_2011,5000470,2011-01-01
+Texas,fall_2012,5077659,2012-01-01
+Texas,fall_2013,5153702,2013-01-01
+Texas,fall_2014,5233765,2014-01-01
+Texas,fall_2015,5301477,2015-01-01
+Texas,fall_2016,5360849,2016-01-01
+Texas,fall_2017,5401341,2017-01-01
+Texas,fall_2018,5433471,2018-01-01
+Texas,white_percent_2000,0.42048009924084007,2000-01-01
+Texas,black_percent_2000,0.14425220691892515,2000-01-01
+Texas,latino_percent_2000,0.40558190312933307,2000-01-01
+Texas,asian_pacific_islander_percent_2000,0.026707432396981097,2000-01-01
+Texas,american_indian_alaska_native_percent_2000,0.002978358313920592,2000-01-01
+Texas,white_percent_2018,0.27436385,2018-01-01
+Texas,black_percent_2018,0.12630085,2018-01-01
+Texas,latino_percent_2018,0.52547626,2018-01-01
+Texas,asian_percent_2018,0.044665371,2018-01-01
+Texas,pacific_islander_percent_2018,0.0015222314000000001,2018-01-01
+Texas,american_indian_alaska_native_percent_2018,0.0037592913,2018-01-01
+Texas,two_or_more_races_percent_2018,0.023912155,2018-01-01
+Texas,white_enrollment_2018,1490748,2018-01-01
+Texas,black_enrollment_2018,686252,2018-01-01
+Texas,latino_enrollment_2018,2855160,2018-01-01
+Texas,asian_enrollment_2018,242688,2018-01-01
+Texas,pacific_islander_enrollment_2018,8271,2018-01-01
+Texas,american_indian_alaska_native_enrollment_2018,20426,2018-01-01
+Texas,two_or_more_races_enrollment_2018,129926,2018-01-01
+Texas,white_enrollment_2000,1706989,2000-01-01
+Texas,black_enrollment_2000,585609,2000-01-01
+Texas,latino_enrollment_2000,1646508,2000-01-01
+Texas,asian_pacific_islander_enrollment_2000,108422,2000-01-01
+Texas,american_indian_alaska_native_enrollment_2000,12091,2000-01-01
+Utah,fall_1990,446652,1990-01-01
+Utah,fall_2000,481485,2000-01-01
+Utah,fall_2008,559778,2008-01-01
+Utah,fall_2009,571586,2009-01-01
+Utah,fall_2010,585552,2010-01-01
+Utah,fall_2011,598832,2011-01-01
+Utah,fall_2012,613279,2012-01-01
+Utah,fall_2013,625461,2013-01-01
+Utah,fall_2014,635577,2014-01-01
+Utah,fall_2015,647870,2015-01-01
+Utah,fall_2016,659801,2016-01-01
+Utah,fall_2017,668274,2017-01-01
+Utah,fall_2018,677031,2018-01-01
+Utah,white_percent_2000,0.8580080376335711,2000-01-01
+Utah,black_percent_2000,0.009728236601347914,2000-01-01
+Utah,latino_percent_2000,0.08916580994215811,2000-01-01
+Utah,asian_pacific_islander_percent_2000,0.027519029668629343,2000-01-01
+Utah,american_indian_alaska_native_percent_2000,0.015578886154293488,2000-01-01
+Utah,white_percent_2018,0.74030731,2018-01-01
+Utah,black_percent_2018,0.014048101,2018-01-01
+Utah,latino_percent_2018,0.17382217,2018-01-01
+Utah,asian_percent_2018,0.017135109,2018-01-01
+Utah,pacific_islander_percent_2018,0.015873718999999998,2018-01-01
+Utah,american_indian_alaska_native_percent_2018,0.010522413,2018-01-01
+Utah,two_or_more_races_percent_2018,0.028291171,2018-01-01
+Utah,white_enrollment_2018,501211,2018-01-01
+Utah,black_enrollment_2018,9511,2018-01-01
+Utah,latino_enrollment_2018,117683,2018-01-01
+Utah,asian_enrollment_2018,11601,2018-01-01
+Utah,pacific_islander_enrollment_2018,10747,2018-01-01
+Utah,american_indian_alaska_native_enrollment_2018,7124,2018-01-01
+Utah,two_or_more_races_enrollment_2018,19154,2018-01-01
+Utah,white_enrollment_2000,413118,2000-01-01
+Utah,black_enrollment_2000,4684,2000-01-01
+Utah,latino_enrollment_2000,42932,2000-01-01
+Utah,asian_pacific_islander_enrollment_2000,13250,2000-01-01
+Utah,american_indian_alaska_native_enrollment_2000,7501,2000-01-01
+Vermont,fall_1990,95762,1990-01-01
+Vermont,fall_2000,102049,2000-01-01
+Vermont,fall_2008,93625,2008-01-01
+Vermont,fall_2009,91451,2009-01-01
+Vermont,fall_2010,96858,2010-01-01
+Vermont,fall_2011,89908,2011-01-01
+Vermont,fall_2012,89624,2012-01-01
+Vermont,fall_2013,88690,2013-01-01
+Vermont,fall_2014,87311,2014-01-01
+Vermont,fall_2015,87866,2015-01-01
+Vermont,fall_2016,88428,2016-01-01
+Vermont,fall_2017,88028,2017-01-01
+Vermont,fall_2018,87074,2018-01-01
+Vermont,white_percent_2000,0.963390136111084,2000-01-01
+Vermont,black_percent_2000,0.010945722153083324,2000-01-01
+Vermont,latino_percent_2000,0.005840331605405247,2000-01-01
+Vermont,asian_pacific_islander_percent_2000,0.014169663592979841,2000-01-01
+Vermont,american_indian_alaska_native_percent_2000,0.005654146537447697,2000-01-01
+Vermont,white_percent_2018,0.8979029300000001,2018-01-01
+Vermont,black_percent_2018,0.024128902,2018-01-01
+Vermont,latino_percent_2018,0.023807336000000002,2018-01-01
+Vermont,asian_percent_2018,0.02261295,2018-01-01
+Vermont,pacific_islander_percent_2018,0.0012747778000000002,2018-01-01
+Vermont,american_indian_alaska_native_percent_2018,0.0031352643,2018-01-01
+Vermont,two_or_more_races_percent_2018,0.027137837,2018-01-01
+Vermont,white_enrollment_2018,78184,2018-01-01
+Vermont,black_enrollment_2018,2101,2018-01-01
+Vermont,latino_enrollment_2018,2073,2018-01-01
+Vermont,asian_enrollment_2018,1969,2018-01-01
+Vermont,pacific_islander_enrollment_2018,111,2018-01-01
+Vermont,american_indian_alaska_native_enrollment_2018,273,2018-01-01
+Vermont,two_or_more_races_enrollment_2018,2363,2018-01-01
+Vermont,white_enrollment_2000,98313,2000-01-01
+Vermont,black_enrollment_2000,1117,2000-01-01
+Vermont,latino_enrollment_2000,596,2000-01-01
+Vermont,asian_pacific_islander_enrollment_2000,1446,2000-01-01
+Vermont,american_indian_alaska_native_enrollment_2000,577,2000-01-01
+Virginia,fall_1990,998601,1990-01-01
+Virginia,fall_2000,1144915,2000-01-01
+Virginia,fall_2008,1235795,2008-01-01
+Virginia,fall_2009,1245340,2009-01-01
+Virginia,fall_2010,1251440,2010-01-01
+Virginia,fall_2011,1257883,2011-01-01
+Virginia,fall_2012,1265419,2012-01-01
+Virginia,fall_2013,1273825,2013-01-01
+Virginia,fall_2014,1280381,2014-01-01
+Virginia,fall_2015,1283590,2015-01-01
+Virginia,fall_2016,1287026,2016-01-01
+Virginia,fall_2017,1291462,2017-01-01
+Virginia,fall_2018,1289367,2018-01-01
+Virginia,white_percent_2000,0.6361214587982514,2000-01-01
+Virginia,black_percent_2000,0.27085591506793083,2000-01-01
+Virginia,latino_percent_2000,0.04878964813981824,2000-01-01
+Virginia,asian_pacific_islander_percent_2000,0.04142578270002577,2000-01-01
+Virginia,american_indian_alaska_native_percent_2000,0.0028071952939737886,2000-01-01
+Virginia,white_percent_2018,0.48397314,2018-01-01
+Virginia,black_percent_2018,0.22169095,2018-01-01
+Virginia,latino_percent_2018,0.16165452,2018-01-01
+Virginia,asian_percent_2018,0.071387743,2018-01-01
+Virginia,pacific_islander_percent_2018,0.0016558513,2018-01-01
+Virginia,american_indian_alaska_native_percent_2018,0.0026431575000000003,2018-01-01
+Virginia,two_or_more_races_percent_2018,0.056994634,2018-01-01
+Virginia,white_enrollment_2018,624019,2018-01-01
+Virginia,black_enrollment_2018,285841,2018-01-01
+Virginia,latino_enrollment_2018,208432,2018-01-01
+Virginia,asian_enrollment_2018,92045,2018-01-01
+Virginia,pacific_islander_enrollment_2018,2135,2018-01-01
+Virginia,american_indian_alaska_native_enrollment_2018,3408,2018-01-01
+Virginia,two_or_more_races_enrollment_2018,73487,2018-01-01
+Virginia,white_enrollment_2000,728305,2000-01-01
+Virginia,black_enrollment_2000,310107,2000-01-01
+Virginia,latino_enrollment_2000,55860,2000-01-01
+Virginia,asian_pacific_islander_enrollment_2000,47429,2000-01-01
+Virginia,american_indian_alaska_native_enrollment_2000,3214,2000-01-01
+Washington,fall_1990,839709,1990-01-01
+Washington,fall_2000,1004770,2000-01-01
+Washington,fall_2008,1037018,2008-01-01
+Washington,fall_2009,1035347,2009-01-01
+Washington,fall_2010,1043788,2010-01-01
+Washington,fall_2011,1045453,2011-01-01
+Washington,fall_2012,1051694,2012-01-01
+Washington,fall_2013,1058936,2013-01-01
+Washington,fall_2014,1073638,2014-01-01
+Washington,fall_2015,1087030,2015-01-01
+Washington,fall_2016,1101711,2016-01-01
+Washington,fall_2017,1110367,2017-01-01
+Washington,fall_2018,1123736,2018-01-01
+Washington,white_percent_2000,0.7442150940016122,2000-01-01
+Washington,black_percent_2000,0.052952416971048105,2000-01-01
+Washington,latino_percent_2000,0.10243637847467578,2000-01-01
+Washington,asian_pacific_islander_percent_2000,0.07331329558008301,2000-01-01
+Washington,american_indian_alaska_native_percent_2000,0.02708281497258079,2000-01-01
+Washington,white_percent_2018,0.53271676,2018-01-01
+Washington,black_percent_2018,0.044777421000000005,2018-01-01
+Washington,latino_percent_2018,0.23659205,2018-01-01
+Washington,asian_percent_2018,0.079050596,2018-01-01
+Washington,pacific_islander_percent_2018,0.011322054,2018-01-01
+Washington,american_indian_alaska_native_percent_2018,0.011970783,2018-01-01
+Washington,two_or_more_races_percent_2018,0.08357034,2018-01-01
+Washington,white_enrollment_2018,598633,2018-01-01
+Washington,black_enrollment_2018,50318,2018-01-01
+Washington,latino_enrollment_2018,265867,2018-01-01
+Washington,asian_enrollment_2018,88832,2018-01-01
+Washington,pacific_islander_enrollment_2018,12723,2018-01-01
+Washington,american_indian_alaska_native_enrollment_2018,13452,2018-01-01
+Washington,two_or_more_races_enrollment_2018,93911,2018-01-01
+Washington,white_enrollment_2000,747765,2000-01-01
+Washington,black_enrollment_2000,53205,2000-01-01
+Washington,latino_enrollment_2000,102925,2000-01-01
+Washington,asian_pacific_islander_enrollment_2000,73663,2000-01-01
+Washington,american_indian_alaska_native_enrollment_2000,27212,2000-01-01
+West Virginia,fall_1990,322389,1990-01-01
+West Virginia,fall_2000,286367,2000-01-01
+West Virginia,fall_2008,282729,2008-01-01
+West Virginia,fall_2009,282662,2009-01-01
+West Virginia,fall_2010,282879,2010-01-01
+West Virginia,fall_2011,282870,2011-01-01
+West Virginia,fall_2012,283044,2012-01-01
+West Virginia,fall_2013,280958,2013-01-01
+West Virginia,fall_2014,280310,2014-01-01
+West Virginia,fall_2015,277452,2015-01-01
+West Virginia,fall_2016,273855,2016-01-01
+West Virginia,fall_2017,272266,2017-01-01
+West Virginia,fall_2018,267976,2018-01-01
+West Virginia,white_percent_2000,0.9468514179357258,2000-01-01
+West Virginia,black_percent_2000,0.04308457329231371,2000-01-01
+West Virginia,latino_percent_2000,0.003687575733237419,2000-01-01
+West Virginia,asian_pacific_islander_percent_2000,0.00534279438622467,2000-01-01
+West Virginia,american_indian_alaska_native_percent_2000,0.0010336386524983675,2000-01-01
+West Virginia,white_percent_2018,0.8970728699999999,2018-01-01
+West Virginia,black_percent_2018,0.041929128,2018-01-01
+West Virginia,latino_percent_2018,0.018927068000000002,2018-01-01
+West Virginia,asian_percent_2018,0.0067394095,2018-01-01
+West Virginia,pacific_islander_percent_2018,NA,2018-01-01
+West Virginia,american_indian_alaska_native_percent_2018,8.620174999999999e-4,2018-01-01
+West Virginia,two_or_more_races_percent_2018,0.034025435,2018-01-01
+West Virginia,white_enrollment_2018,240394,2018-01-01
+West Virginia,black_enrollment_2018,11236,2018-01-01
+West Virginia,latino_enrollment_2018,5072,2018-01-01
+West Virginia,asian_enrollment_2018,1806,2018-01-01
+West Virginia,pacific_islander_enrollment_2018,NA,2018-01-01
+West Virginia,american_indian_alaska_native_enrollment_2018,231,2018-01-01
+West Virginia,two_or_more_races_enrollment_2018,9118,2018-01-01
+West Virginia,white_enrollment_2000,271147,2000-01-01
+West Virginia,black_enrollment_2000,12338,2000-01-01
+West Virginia,latino_enrollment_2000,1056,2000-01-01
+West Virginia,asian_pacific_islander_enrollment_2000,1530,2000-01-01
+West Virginia,american_indian_alaska_native_enrollment_2000,296,2000-01-01
+Wisconsin,fall_1990,797621,1990-01-01
+Wisconsin,fall_2000,879476,2000-01-01
+Wisconsin,fall_2008,873750,2008-01-01
+Wisconsin,fall_2009,872436,2009-01-01
+Wisconsin,fall_2010,872286,2010-01-01
+Wisconsin,fall_2011,871105,2011-01-01
+Wisconsin,fall_2012,872436,2012-01-01
+Wisconsin,fall_2013,874414,2013-01-01
+Wisconsin,fall_2014,871432,2014-01-01
+Wisconsin,fall_2015,867800,2015-01-01
+Wisconsin,fall_2016,864432,2016-01-01
+Wisconsin,fall_2017,860753,2017-01-01
+Wisconsin,fall_2018,859333,2018-01-01
+Wisconsin,white_percent_2000,0.8072579581478062,2000-01-01
+Wisconsin,black_percent_2000,0.10034725222746271,2000-01-01
+Wisconsin,latino_percent_2000,0.04543387198741069,2000-01-01
+Wisconsin,asian_pacific_islander_percent_2000,0.032927561411567795,2000-01-01
+Wisconsin,american_indian_alaska_native_percent_2000,0.01403335622575261,2000-01-01
+Wisconsin,white_percent_2018,0.69254294,2018-01-01
+Wisconsin,black_percent_2018,0.090940299,2018-01-01
+Wisconsin,latino_percent_2018,0.12322813,2018-01-01
+Wisconsin,asian_percent_2018,0.040396447,2018-01-01
+Wisconsin,pacific_islander_percent_2018,7.575643e-4,2018-01-01
+Wisconsin,american_indian_alaska_native_percent_2018,0.011089997,2018-01-01
+Wisconsin,two_or_more_races_percent_2018,0.041044624,2018-01-01
+Wisconsin,white_enrollment_2018,595125,2018-01-01
+Wisconsin,black_enrollment_2018,78148,2018-01-01
+Wisconsin,latino_enrollment_2018,105894,2018-01-01
+Wisconsin,asian_enrollment_2018,34714,2018-01-01
+Wisconsin,pacific_islander_enrollment_2018,651,2018-01-01
+Wisconsin,american_indian_alaska_native_enrollment_2018,9530,2018-01-01
+Wisconsin,two_or_more_races_enrollment_2018,35271,2018-01-01
+Wisconsin,white_enrollment_2000,709964,2000-01-01
+Wisconsin,black_enrollment_2000,88253,2000-01-01
+Wisconsin,latino_enrollment_2000,39958,2000-01-01
+Wisconsin,asian_pacific_islander_enrollment_2000,28959,2000-01-01
+Wisconsin,american_indian_alaska_native_enrollment_2000,12342,2000-01-01
+Wyoming,fall_1990,98226,1990-01-01
+Wyoming,fall_2000,89940,2000-01-01
+Wyoming,fall_2008,87161,2008-01-01
+Wyoming,fall_2009,88155,2009-01-01
+Wyoming,fall_2010,89009,2010-01-01
+Wyoming,fall_2011,90099,2011-01-01
+Wyoming,fall_2012,91533,2012-01-01
+Wyoming,fall_2013,92732,2013-01-01
+Wyoming,fall_2014,94067,2014-01-01
+Wyoming,fall_2015,94717,2015-01-01
+Wyoming,fall_2016,94170,2016-01-01
+Wyoming,fall_2017,94258,2017-01-01
+Wyoming,fall_2018,94313,2018-01-01
+Wyoming,white_percent_2000,0.8788970424727596,2000-01-01
+Wyoming,black_percent_2000,0.012174783188792528,2000-01-01
+Wyoming,latino_percent_2000,0.06927951967978653,2000-01-01
+Wyoming,asian_pacific_islander_percent_2000,0.00867244829886591,2000-01-01
+Wyoming,american_indian_alaska_native_percent_2000,0.03097620635979542,2000-01-01
+Wyoming,white_percent_2018,0.7765313399999999,2018-01-01
+Wyoming,black_percent_2018,0.01087867,2018-01-01
+Wyoming,latino_percent_2018,0.13836905,2018-01-01
+Wyoming,asian_percent_2018,0.0083127459,2018-01-01
+Wyoming,pacific_islander_percent_2018,0.0016328608,2018-01-01
+Wyoming,american_indian_alaska_native_percent_2018,0.036495499,2018-01-01
+Wyoming,two_or_more_races_percent_2018,0.027779839,2018-01-01
+Wyoming,white_enrollment_2018,73237,2018-01-01
+Wyoming,black_enrollment_2018,1026,2018-01-01
+Wyoming,latino_enrollment_2018,13050,2018-01-01
+Wyoming,asian_enrollment_2018,784,2018-01-01
+Wyoming,pacific_islander_enrollment_2018,154,2018-01-01
+Wyoming,american_indian_alaska_native_enrollment_2018,3442,2018-01-01
+Wyoming,two_or_more_races_enrollment_2018,2620,2018-01-01
+Wyoming,white_enrollment_2000,79048,2000-01-01
+Wyoming,black_enrollment_2000,1095,2000-01-01
+Wyoming,latino_enrollment_2000,6231,2000-01-01
+Wyoming,asian_pacific_islander_enrollment_2000,780,2000-01-01
+Wyoming,american_indian_alaska_native_enrollment_2000,2786,2000-01-01
